@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AiLabs - AI that works. For businesses that do.</title>
-  <meta name="description" content="AiLabs builds AI agents, business apps and automation for NZ small businesses. Christchurch-based, fast to ship, built to fit. Book a free call today." />
+  <meta name="description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
   <link rel="canonical" href="https://ailabs.co.nz" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <meta property="og:title" content="AiLabs - AI that works. For businesses that do." />
-  <meta property="og:description" content="AiLabs builds AI agents, business apps and automation for NZ small businesses. Christchurch-based, fast to ship, built to fit. Book a free call today." />
+  <meta property="og:description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
   <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <meta property="og:url" content="https://ailabs.co.nz" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AiLabs" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="AiLabs - AI that works. For businesses that do." />
-  <meta name="twitter:description" content="AiLabs builds AI agents, business apps and automation for NZ small businesses. Christchurch-based, fast to ship, built to fit." />
+  <meta name="twitter:description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
   <meta name="twitter:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -240,6 +240,8 @@
     .services-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
     @media (min-width: 720px) { .services-grid { grid-template-columns: 1fr 1fr; } }
     @media (min-width: 1080px) { .services-grid { grid-template-columns: repeat(4, 1fr); } }
+    @media (min-width: 1080px) { .services-grid--3 { grid-template-columns: repeat(3, 1fr); } }
+    @media (min-width: 1080px) { .services-grid--2 { grid-template-columns: repeat(2, 1fr); } }
     .service {
       background: var(--surface);
       border-radius: 30px;
@@ -588,7 +590,7 @@
     "@id": "https://ailabs.co.nz",
     "name": "AiLabs",
     "url": "https://ailabs.co.nz",
-    "description": "AI agents, business apps and automation for NZ small businesses.",
+    "description": "Enquiry-to-Reply setup and a free AI search check for NZ small businesses.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Christchurch",
@@ -601,6 +603,13 @@
       "name": "New Zealand"
     },
     "email": "hello@ailabs.co.nz",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "email": "hello@ailabs.co.nz",
+      "areaServed": "NZ",
+      "availableLanguage": "English"
+    },
     "logo": {
       "@type": "ImageObject",
       "url": "https://ailabs.co.nz/assets/logo.svg",
@@ -620,13 +629,11 @@
   <a href="#" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
   <div class="nav-links">
     <a href="#why">Why us</a>
-    <a href="#services">What we build</a>
-    <a href="#calc">Savings calculator</a>
-    <a href="#audits">Audits</a>
+    <a href="#services">What we offer</a>
     <a href="#how">How it works</a>
-    <!-- <a href="#work">Work</a> -->
-    <a href="/blog/">Blog</a>
+        <a href="/blog/">Blog</a>
     <a href="/services">Services</a>
+    <a href="mailto:hello@ailabs.co.nz">Email us</a>
   </div>
   <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
 </nav>
@@ -638,20 +645,19 @@
       <div class="hero-head">
         <span class="eyebrow">New Zealand</span>
         <h1 class="display">AI that <span class="mark">works.</span><br>For businesses<br>that do.</h1>
-        <p class="alt-head hero-sub">You're losing hours to tasks AI should be handling. We build the agents, apps and automations that quietly do the work - fast, affordable, and built to fit your business.</p>
+        <p class="alt-head hero-sub">Draft replies to your website enquiries, ready for you to approve. Plus a free check of how AI search reads your website.</p>
         <div class="hero-cta-row">
-          <a href="#calc" class="btn btn-primary">See your savings <span class="arrow">-></span></a>
-          <a href="#services" class="btn btn-secondary">What we build</a>
+          <a href="/enquiry-to-reply.html" class="btn btn-primary">See Enquiry-to-Reply <span class="arrow">-></span></a>
+          <a href="#services" class="btn btn-secondary">What we offer</a>
         </div>
       </div>
-      <aside class="hero-aside" aria-label="What we ship">
-        <div class="stat-big">10&times;<em> faster.</em></div>
-        <p>We use AI to build, so projects ship in days - not the six-week account-manager marathon you were quoted.</p>
+      <aside class="hero-aside" aria-label="What we offer">
+        <div class="stat-big">Drafts<em> only.</em></div>
+        <p>Enquiry-to-Reply logs each enquiry and drafts a reply. A person approves every reply. Nothing is sent automatically.</p>
         <div class="chips">
-          <span class="chip">AI Agents</span>
-          <span class="chip">Business Apps</span>
-          <span class="chip">Automation</span>
-          <span class="chip">Strategy</span>
+          <span class="chip">Enquiry-to-Reply</span>
+          <span class="chip">Set up in your own accounts</span>
+          <span class="chip">Free AI search check</span>
         </div>
       </aside>
     </div>
@@ -670,14 +676,14 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">Why AiLabs</span>
-      <h2 class="display">No strategy decks.<br>No account managers.</h2>
-      <p class="alt-head">Most AI consultants hand you a report and leave. Most dev agencies take months and charge for it. We do neither.</p>
+      <h2 class="display">Plain offers.<br>Fixed prices.</h2>
+      <p class="alt-head">Each offer has a stated scope and a price you see before you commit. No account managers between you and the person doing the work.</p>
     </div>
     <div class="reasons">
-      <div class="reason reveal"><h3>Faster &amp; cheaper</h3><p>We use AI to build, which means less time and less cost than a traditional agency.</p></div>
-      <div class="reason reveal"><h3>Direct access</h3><p>You deal with us directly - no account managers, no handoffs. One team that knows your project inside out.</p></div>
-      <div class="reason reveal"><h3>Tech that fits</h3><p>We understand both the business problem and how to solve it. No generic tools bolted together.</p></div>
-      <div class="reason reveal"><h3>NZ-based</h3><p>Local hours, local context, easy to reach. No offshore delays or communication gaps.</p></div>
+      <div class="reason reveal"><h3>Fixed, stated prices</h3><p>One paid offer, a one-off price. The quote says what is included and what the platform subscription is, if there is one.</p></div>
+      <div class="reason reveal"><h3>Direct access</h3><p>You deal with us directly - no account managers, no handoffs.</p></div>
+      <div class="reason reveal"><h3>A person stays in charge</h3><p>Our tools draft. They do not send. Every reply is read and approved by someone in your business first.</p></div>
+      <div class="reason reveal"><h3>NZ-based</h3><p>Christchurch-based. You reach us by email and we reply in writing.</p></div>
     </div>
   </div>
 </section>
@@ -687,152 +693,27 @@
 <section id="services">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow">What we build</span>
-      <h2 class="display">Tools that quietly<br>do the work.</h2>
-      <p class="alt-head">Four shapes of engagement. Pick the one that fits - or we'll tell you which one does.</p>
+      <span class="eyebrow">What we offer</span>
+      <h2 class="display">One paid offer.<br>One free check.</h2>
+      <p class="alt-head">Each has a stated scope. The paid offer has a fixed price. These are new offers, so we have no case studies to show yet.</p>
     </div>
-    <div class="services-grid">
+    <div class="services-grid services-grid--2">
       <article class="service reveal">
         <div>
           <div class="glyph">◆</div>
-          <h3>AI Agents</h3>
-          <p>Software that thinks on its own - handling tasks, making decisions and sending messages while you get on with the real work.</p>
+          <h3>Enquiry-to-Reply - NZ$1,950</h3>
+          <p>One-off setup. Each enquiry from your website form is logged in a sheet you own, and a reply is drafted for you to approve. A person approves every reply. Includes 30 days of fix-only support. <a href="/enquiry-to-reply.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">See what is included →</a></p>
         </div>
-        <span class="num">01 / Agent</span>
+        <span class="num">01 / Setup</span>
       </article>
       <article class="service reveal">
         <div>
           <div class="glyph">▢</div>
-          <h3>Business Apps</h3>
-          <p>Off-the-shelf tools don't fit every business. We build what you actually need - without the agency price tag.</p>
+          <h3>Free AI search check</h3>
+          <p>We look at the public pages of your website and send up to three findings worth fixing. No score, no obligation. <a href="/ai-search-check.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">How to ask for it →</a></p>
         </div>
-        <span class="num">02 / App</span>
+        <span class="num">02 / Free</span>
       </article>
-      <article class="service reveal">
-        <div>
-          <div class="glyph">↻</div>
-          <h3>Automation</h3>
-          <p>Your systems should talk to each other. We connect them, cut the manual steps, and give you your time back.</p>
-        </div>
-        <span class="num">03 / Flow</span>
-      </article>
-      <article class="service reveal">
-        <div>
-          <div class="glyph">✦</div>
-          <h3>Strategy &amp; Advice</h3>
-          <p>Not sure where to start? We'll look at how your business runs and tell you exactly where AI will help most. <a href="/blog/where-to-start-with-ai-nz-small-business/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">Read our getting started guide →</a></p>
-        </div>
-        <span class="num">04 / Plan</span>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="calc" aria-labelledby="calc-title">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Time saver calculator</span>
-      <h2 class="display" id="calc-title">How much is<br>that task really<br>costing you?</h2>
-      <p class="alt-head">Tell us what you (or someone on your team) does repeatedly. We'll show you what it costs, what AiLabs costs, and when it pays itself back.</p>
-    </div>
-
-    <div class="calc-grid">
-      <form class="calc-form" id="calcForm">
-        <label for="task">The task</label>
-        <input id="task" type="text" placeholder="e.g. Sending quote follow-ups" autocomplete="off" />
-
-        <label for="time">How long it takes</label>
-        <div class="calc-row">
-          <input id="time" type="number" min="0" step="0.5" placeholder="Hours" inputmode="decimal" />
-          <select id="unit" aria-label="Per">
-            <option value="day">per day</option>
-            <option value="week" selected>per week</option>
-            <option value="month">per month</option>
-          </select>
-        </div>
-
-        <label for="rate">Hourly cost (NZD)</label>
-        <input id="rate" type="number" min="0" step="1" placeholder="e.g. 45" inputmode="decimal" />
-        <p class="hint">Use the fully-loaded rate - salary plus overheads.</p>
-
-        <div style="margin-top:1.75rem; display:flex; gap:0.6rem; flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary" id="calcBtn">Calculate savings <span class="arrow">-></span></button>
-          <button type="button" class="btn btn-secondary" id="calcReset" style="background:rgba(255,255,255,0.08); color:var(--bg);">Reset</button>
-        </div>
-      </form>
-
-      <div class="calc-result" id="calcResult" aria-live="polite">
-        <div>
-          <div class="result-lead">Your first-year savings</div>
-          <div class="result-big" id="savingsBig">$-<small id="savingsSmall">Fill in the form to see the numbers.</small></div>
-        </div>
-        <div class="result-rows" id="resultRows" hidden>
-          <div class="result-row"><span>Hours reclaimed / year</span><span id="rHours">-</span></div>
-          <div class="result-row"><span>Current cost / month</span><span id="rMonthly">-</span></div>
-          <div class="result-row"><span>AiLabs year-one cost</span><span id="rAilabs">-</span></div>
-          <div class="result-row accent"><span>Payback period</span><span id="rPayback">-</span></div>
-        </div>
-        <div class="result-cta">
-          <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch about this <span class="arrow">-></span></button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="audits">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Where to start</span>
-      <h2 class="display">Find out exactly<br>where AI fits<br>your business.</h2>
-      <p class="alt-head">Before you build anything, you need to know what's worth building. Our audit products give you that clarity — fast.</p>
-    </div>
-    <div class="audit-grid">
-
-      <div class="audit-card reveal">
-        <div class="audit-tier">Tier 1 — Door opener</div>
-        <div class="audit-card-body">
-          <h3>AI Readiness Check</h3>
-          <div class="audit-price">$797 <span>+ GST</span></div>
-          <p class="audit-desc">A rapid assessment of your business — your tools, your processes, your team. We surface what's ready for AI now and what quick wins are sitting unused in tools you already pay for.</p>
-          <div class="audit-deliverable-label">What you get</div>
-          <ul class="audit-deliverables">
-            <li>AI Readiness Score (0–100)</li>
-            <li>Current systems snapshot</li>
-            <li>3–5 quick wins with effort and impact ratings</li>
-            <li>Recommended next steps</li>
-            <li>30-min walkthrough call</li>
-          </ul>
-          <div class="audit-meta">~1 week from intake to delivered report</div>
-        </div>
-        <a href="#" class="btn btn-primary audit-cta">Book a Readiness Check <span class="arrow">-></span></a>
-      </div>
-
-      <div class="audit-card audit-card--dark reveal">
-        <div class="audit-tier">Tier 2 — Full depth</div>
-        <div class="audit-card-body">
-          <h3>AI Blueprint</h3>
-          <div class="audit-price">$2,997 <span>+ GST</span></div>
-          <p class="audit-desc">A complete map of your business — every department, every workflow, every system. We model the ROI on every opportunity so you know what each automation is worth before spending a dollar on it.</p>
-          <div class="audit-deliverable-label">What you get</div>
-          <ul class="audit-deliverables">
-            <li>Findings presentation (live walkthrough, in-person or remote)</li>
-            <li>Every AI opportunity mapped and explained</li>
-            <li>ROI model — hours saved, $ saved, payback period per item</li>
-            <li>Prioritised implementation roadmap</li>
-            <li>Recommended tools and approach</li>
-          </ul>
-          <div class="audit-meta">As little as 2 weeks from intake to presentation</div>
-        </div>
-        <a href="#" class="btn audit-cta" style="background:var(--green);color:var(--green-dark);">Book an AI Blueprint <span class="arrow">-></span></a>
-      </div>
-
-    </div>
-    <div class="audit-credit reveal">
-      <span class="audit-credit-icon">→</span>
-      <div>
-        <strong>Readiness Check fee credited in full.</strong> Book your AI Blueprint within 30 days and your $797 comes straight off the price — the Readiness Check pays for itself.
-      </div>
     </div>
   </div>
 </section>
@@ -844,9 +725,9 @@
       <h2 class="display">Three steps.<br>No drawn-out process.</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><div class="step-num">01</div><div><h3>You reach out</h3><p>Tell us where time gets lost. We'll reply and set up a call that works around your schedule. Free, no pitch, no pressure.</p></div></div>
-      <div class="step reveal"><div class="step-num">02</div><div><h3>We build</h3><p>Fast. Scoped. No bloat. No six-week project plans. We use AI to build, so it costs less and ships sooner.</p></div></div>
-      <div class="step reveal"><div class="step-num">03</div><div><h3>You run it</h3><p>A tool built for your business, that your team can use from day one. We don't move on until it works.</p></div></div>
+      <div class="step reveal"><div class="step-num">01</div><div><h3>You reach out</h3><p>Tell us where time gets lost, by email or the contact form. We reply in writing. A call is optional and by arrangement. Free, no pitch, no pressure.</p></div></div>
+      <div class="step reveal"><div class="step-num">02</div><div><h3>We agree it in writing</h3><p>A written quote with a fixed price and a clear scope. Nothing starts until you have agreed to it.</p></div></div>
+      <div class="step reveal"><div class="step-num">03</div><div><h3>You stay in control</h3><p>We build it in your own accounts and send a written handover guide. Your people make the decisions.</p></div></div>
     </div>
   </div>
 </section>
@@ -860,7 +741,7 @@
       </div>
       <div class="about-body">
         <p>Dan spent seven years as a Service Delivery Manager at a Christchurch IT firm - managing technology for the kind of businesses AiLabs now serves. He's seen firsthand where time gets wasted, where things break, and what a business owner actually needs from their tech.</p>
-        <p>AiLabs is what happens when that experience meets AI. Not a consultancy handing you a report. Not an offshore dev shop. Someone who knows NZ SMBs, knows the tech, and builds things fast.</p>
+        <p>AiLabs is what happens when that experience meets AI. Someone who knows NZ SMBs and the tech they run on, and who you deal with directly.</p>
       </div>
     </div>
   </div>
@@ -870,8 +751,8 @@
 <section id="cta">
   <div class="wrap">
     <span class="eyebrow" style="background:rgba(22,51,0,0.12); color:var(--green-dark);">Get started</span>
-    <h2 class="display" style="margin-top:1.25rem;">Ready to stop<br>doing it the<br>hard way?</h2>
-    <p class="alt-head">Drop us a message. We'll find one thing AI can fix in your business - no pitch, no obligation.</p>
+    <h2 class="display" style="margin-top:1.25rem;">Ready to talk<br>it through?</h2>
+    <p class="alt-head">Drop us a message, or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. Tell us how enquiries reach you today and we'll say plainly whether we can help. No pitch, no obligation.</p>
     <button type="button" class="btn btn-dark" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
   </div>
 </section>
@@ -879,11 +760,13 @@
 <footer>
   <a href="#" class="logo">AiLabs<span class="logo-dot"></span></a>
   <nav class="footer-legal" aria-label="Legal">
+    <a href="/enquiry-to-reply.html">Enquiry-to-Reply</a>
+    <a href="/ai-search-check.html">Free AI search check</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
     <a href="data-deletion.html">Data deletion</a>
   </nav>
-  <p>© 2026 AiLabs · New Zealand · hello@ailabs.co.nz</p>
+  <p>© 2026 AiLabs · New Zealand · <a href="mailto:hello@ailabs.co.nz" style="color:inherit">hello@ailabs.co.nz</a></p>
 </footer>
 
 <div id="bookModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
@@ -928,7 +811,7 @@
     <button type="button" class="modal-close" data-modal-close="policy" aria-label="Close">×</button>
     <div class="modal-head">
       <h2 id="policyModalTitle">Free NZ AI Policy Template</h2>
-      <p>Privacy Act 2020 compliant. Copy-paste ready. We'll email it straight away.</p>
+      <p>A starting point for your team, not legal advice. We'll email it straight away.</p>
     </div>
     <form id="policyForm" class="contact-form" novalidate>
       <div>
@@ -946,7 +829,7 @@
       <div class="form-actions">
         <button id="policySend" type="button" class="btn btn-primary">Send me the template <span class="arrow">-></span></button>
       </div>
-      <p style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem">No spam. Unsubscribe any time.</p>
+      <p style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem">We'll only email you the template.</p>
     </form>
     <div id="policySuccess" hidden></div>
   </div>
@@ -958,7 +841,7 @@
     const target = document.getElementById('valueTarget');
     const phrases = [
         "<span class='mark'>Built in NZ</span> for NZ SMBs",
-        "Ship in <span class='mark'>days</span>, not months",
+        "A person <span class='mark'>approves</span> every reply",
         "Automate the <span class='mark'>boring</span> parts",
         "Stop doing it <span class='mark'>the hard way</span>"
     ];
@@ -989,75 +872,11 @@
     setTimeout(() => reveals.forEach(el => el.classList.add('visible')), 2500);
   }
 
-  // ---- Time Saver Calculator ----
-  const PRICE_UPFRONT = 600;
-  const PRICE_MONTHLY = 149;
-
   const $ = (id) => document.getElementById(id);
-  const nz = new Intl.NumberFormat('en-NZ', { style: 'currency', currency: 'NZD', maximumFractionDigits: 0 });
-  const num = new Intl.NumberFormat('en-NZ', { maximumFractionDigits: 0 });
-
-  function calcSavings() {
-    const task = ($('task').value || '').trim() || 'this task';
-    const time = parseFloat($('time').value);
-    const unit = $('unit').value;
-    const rate = parseFloat($('rate').value);
-
-    if (!isFinite(time) || time <= 0 || !isFinite(rate) || rate <= 0) {
-      $('savingsBig').innerHTML = '$-<small>Enter hours and an hourly rate to see the numbers.</small>';
-      $('resultRows').hidden = true;
-      return;
-    }
-
-    // Convert time to hours per month
-    let hoursPerMonth;
-    if (unit === 'day') hoursPerMonth = time * 21.7;      // workdays
-    else if (unit === 'week') hoursPerMonth = time * 4.33;
-    else hoursPerMonth = time;
-
-    const monthlyCost = hoursPerMonth * rate;
-    const annualCost = monthlyCost * 12;
-    const annualHours = hoursPerMonth * 12;
-    const ailabsYear1 = PRICE_UPFRONT + PRICE_MONTHLY * 12;
-    const year1Savings = annualCost - ailabsYear1;
-
-    let paybackText;
-    if (monthlyCost <= PRICE_MONTHLY) {
-      paybackText = 'Volume too low to pay back';
-    } else {
-      const monthsToPayback = PRICE_UPFRONT / (monthlyCost - PRICE_MONTHLY);
-      paybackText = monthsToPayback < 1 ? 'Under 1 month' : Math.ceil(monthsToPayback) + ' months';
-    }
-
-    const savingsLabel = year1Savings >= 0
-      ? `${nz.format(year1Savings)}`
-      : `−${nz.format(Math.abs(year1Savings))}`;
-
-    $('savingsBig').innerHTML =
-      `${savingsLabel}<small>on <strong style="color:var(--bg);">${escapeHtml(task)}</strong> in the first 12 months</small>`;
-
-    $('rHours').textContent = num.format(Math.round(annualHours)) + ' hrs';
-    $('rMonthly').textContent = nz.format(Math.round(monthlyCost));
-    $('rAilabs').textContent = nz.format(ailabsYear1) + ' / yr';
-    $('rPayback').textContent = paybackText;
-    $('resultRows').hidden = false;
-  }
 
   function escapeHtml(s) {
     return s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
-
-  $('calcBtn').addEventListener('click', calcSavings);
-  $('calcForm').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); calcSavings(); }});
-  ['time','unit','rate','task'].forEach(id => $(id).addEventListener('input', () => {
-    if ($('time').value && $('rate').value) calcSavings();
-  }));
-  $('calcReset').addEventListener('click', () => {
-    ['task','time','rate'].forEach(id => $(id).value = '');
-    $('unit').value = 'week';
-    $('savingsBig').innerHTML = '$-<small>Fill in the form to see the numbers.</small>';
-    $('resultRows').hidden = true;
-  });
 
   // ---- Contact modal ----
   const modal = $('bookModal');
@@ -1257,7 +1076,7 @@
         <div style="text-align:center;padding:2rem 0">
           <div style="font-size:3rem;margin-bottom:1rem">📬</div>
           <h3 style="margin-bottom:.5rem">Check your inbox</h3>
-          <p style="color:#666">We've sent the AI Policy Starter Kit to <strong>${email}</strong>.<br>
+          <p style="color:#666">We've sent the AI Policy Starter Kit to <strong>${escapeHtml(email)}</strong>.<br>
           It may take a couple of minutes to arrive.</p>
         </div>`;
     } catch {
@@ -1268,13 +1087,7 @@
   });
 
   // Form submit prevention (moved from inline handlers)
-  document.getElementById('calcForm').addEventListener('submit', e => e.preventDefault());
   document.getElementById('contactForm').addEventListener('submit', e => e.preventDefault());
-
-  // Audit CTA buttons (moved from inline onclick handlers)
-  document.querySelectorAll('.audit-cta').forEach(el => {
-    el.addEventListener('click', e => { e.preventDefault(); openModal(); });
-  });
 
   }()); // end IIFE
 </script>
