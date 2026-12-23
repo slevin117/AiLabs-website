@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tender Answer Library: reusable answers for tenders and supplier forms | AiLabs</title>
+  <meta name="description" content="A library of edit-ready answers to common tender and supplier-form questions, drafted from your own past tenders and documents. NZ$1,950 one-off, delivered by email." />
+  <link rel="canonical" href="https://ailabs.co.nz/tender-answer-library.html" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <meta property="og:title" content="Tender Answer Library: reusable answers for tenders and supplier forms | AiLabs" />
+  <meta property="og:description" content="A library of edit-ready answers to common tender and supplier-form questions, drafted from your own past tenders and documents. NZ$1,950 one-off, delivered by email." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/tender-answer-library.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Tender Answer Library: reusable answers for tenders and supplier forms | AiLabs" />
+  <meta name="twitter:description" content="A library of edit-ready answers to common tender and supplier-form questions, drafted from your own past tenders and documents. NZ$1,950 one-off, delivered by email." />
+  <meta name="twitter:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/tender-answer-library.html#service",
+  "name": "Tender Answer Library",
+  "description": "A Word document of reusable, edit-ready draft answers to common tender and supplier pre-qualification questions, built from a client's own past tenders and documents, with a gap list and a short how-to. Delivered by email.",
+  "url": "https://ailabs.co.nz/tender-answer-library.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": {
+    "@type": "Offer",
+    "price": "1950",
+    "priceCurrency": "NZD",
+    "url": "https://ailabs.co.nz/tender-answer-library.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you need to meet or call us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents. A call is not required for any part of the job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the price fixed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NZ$1,950 is a one-off price, quoted in writing before you commit. There is no subscription."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we use the answers as they are?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. They are drafts built from your own documents. You check each one against its source and update it before you use it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will this win us tenders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We can't promise that, and we don't claim it. The library is a starting point for your own answers. What it leads to depends on your business and each tender."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about our staff's personal information?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Please send documents with staff personal details removed, or confirm in writing that the staff have been told their information will be used for this purpose. If you are unsure, ask us before you send anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which tools handle our documents?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before you sign, we tell you in writing which tools and providers handle your files, and where. You decide whether to go ahead. We use your documents only to produce your library, and delete or hand back your files at an agreed date, or on your written request, whichever is sooner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new offer and we would rather say so than invent proof."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who is it not for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Businesses that want us to write a specific live tender, or want a monthly service. At this time we are not taking on IT-services and technology-services firms, or health practices as clients."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">Services</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Tender Answer Library</span>
+    <h1 class="display">Your tender and supplier-form answers, written once and ready to edit and reuse.</h1>
+    <p class="alt-head">We turn your past tenders and business documents into a library of draft answers you can edit for your next bid or supplier form. Everything is done by email and shared documents, so no calls or meetings are needed.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Tender%20Answer%20Library">Ask about the Tender Answer Library</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$1,950</div>
+      <p class="note">One-off, fixed price, quoted in writing before you commit. No subscription.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span>A <strong>Word document</strong> of up to 40 reusable draft answers to common tender and supplier pre-qualification questions, such as company profile, relevant experience, method, health and safety, quality, sustainability, insurance and referees.</span></li>
+      <li><span>Each answer shows the <strong>source document and date</strong> it came from, so you can check it quickly.</span></li>
+      <li><span>A <strong>gap list</strong> of questions your documents do not yet answer with evidence.</span></li>
+      <li><span>A <strong>bid/no-bid checklist</strong> and a <strong>requirements-matrix template</strong> (a table that tracks each requirement against your answer).</span></li>
+      <li><span>A short <strong>how-to</strong> for using the library on your next tender.</span></li>
+      <li><span>A copy <strong>shared to a folder you choose</strong>.</span></li>
+      <li><span><strong>One round of changes</strong> by email after delivery.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>Up to 10 of your past tender responses, capability statements, policies and similar documents.</span></li>
+      <li><span>Documents with the <strong>personal details of your staff removed</strong> (for example CVs and referee details), or your written confirmation that those people have been told their information will be used for this purpose.</span></li>
+      <li><span>A short written intake form, which we email you first.</span></li>
+    </ul>
+    <p class="note">Scope is confirmed in writing before you pay. You send files only after a written agreement is signed.</p>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us.</strong> We reply in writing with a plain yes or no on whether it fits.</li>
+      <li><strong>A written intake form and quote.</strong> The quote states the price and what is included.</li>
+      <li><strong>A signed agreement.</strong> We don't start work or take files before it is signed.</li>
+      <li><strong>You upload your documents</strong> to a shared folder.</li>
+      <li><strong>We draft the library.</strong> A person at AiLabs checks each answer against its source before it is sent.</li>
+      <li><strong>Delivery by email and shared document,</strong> then one round of changes in writing.</li>
+      <li><strong>Your files are deleted or handed back</strong> at an agreed date, or on your written request, whichever is sooner.</li>
+    </ol>
+  </div>
+</section>
+<section id="checking">
+  <div class="wrap narrow">
+    <h2 class="display">Your answers are drafts. You check them.</h2>
+    <ul class="checks">
+      <li><span>These are drafts built from your own documents. You check every one before you use it.</span></li>
+      <li><span>We write only from what your documents say. Where they don't support an answer, it goes on the gap list instead of being made up.</span></li>
+      <li><span>You are the one who submits a tender, so you decide what is true and current for your business.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>A promise of results. We make no claim about winning tenders, shortlisting or return on spend.</span></li>
+      <li><span>Writing for a specific live tender. This is a reusable library, not a tender-by-tender service.</span></li>
+      <li><span>Legal advice.</span></li>
+      <li><span>A subscription. It is a one-off job with no monthly fee.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>This is a new offer. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Do you need to meet or call us?</summary><p>No. Everything is by email and shared documents. A call is not required for any part of the job.</p></details>
+    <details><summary>Is the price fixed?</summary><p>Yes. NZ$1,950 is a one-off price, quoted in writing before you commit. There is no subscription.</p></details>
+    <details><summary>Can we use the answers as they are?</summary><p>No. They are drafts built from your own documents. You check each one against its source and update it before you use it.</p></details>
+    <details><summary>Will this win us tenders?</summary><p>We can't promise that, and we don't claim it. The library is a starting point for your own answers. What it leads to depends on your business and each tender.</p></details>
+    <details><summary>What about our staff&#x27;s personal information?</summary><p>Please send documents with staff personal details removed, or confirm in writing that the staff have been told their information will be used for this purpose. If you are unsure, ask us before you send anything.</p></details>
+    <details><summary>Which tools handle our documents?</summary><p>Before you sign, we tell you in writing which tools and providers handle your files, and where. You decide whether to go ahead. We use your documents only to produce your library, and delete or hand back your files at an agreed date, or on your written request, whichever is sooner.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new offer and we would rather say so than invent proof.</p></details>
+    <details><summary>Who is it not for?</summary><p>Businesses that want us to write a specific live tender, or want a monthly service. At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us the kind of tenders or supplier forms you face and we'll reply with a plain yes or no on whether this fits.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Tender%20Answer%20Library">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other offers: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>

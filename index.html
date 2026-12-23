@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AiLabs - AI that works. For businesses that do.</title>
-  <meta name="description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
+  <title>AiLabs - Written work your business keeps and reuses</title>
+  <meta name="description" content="AiLabs, Christchurch. Fixed-price written work for NZ businesses: a Tender Answer Library (NZ$1,950), Written Procedures (NZ$1,200) and a Staff AI Rules Pack (NZ$690)." />
   <link rel="canonical" href="https://ailabs.co.nz" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <meta property="og:title" content="AiLabs - AI that works. For businesses that do." />
-  <meta property="og:description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
+  <meta property="og:title" content="AiLabs - Written work your business keeps and reuses" />
+  <meta property="og:description" content="AiLabs, Christchurch. Fixed-price written work for NZ businesses: a Tender Answer Library (NZ$1,950), Written Procedures (NZ$1,200) and a Staff AI Rules Pack (NZ$690)." />
   <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <meta property="og:url" content="https://ailabs.co.nz" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AiLabs" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="AiLabs - AI that works. For businesses that do." />
-  <meta name="twitter:description" content="AiLabs, Christchurch. Enquiry-to-Reply for NZ$1,950 and a free AI search check for your website." />
+  <meta name="twitter:title" content="AiLabs - Written work your business keeps and reuses" />
+  <meta name="twitter:description" content="AiLabs, Christchurch. Fixed-price written work for NZ businesses: a Tender Answer Library (NZ$1,950), Written Procedures (NZ$1,200) and a Staff AI Rules Pack (NZ$690)." />
   <meta name="twitter:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -78,10 +78,10 @@
       display: inline-flex; align-items: baseline; gap: 0.1rem;
     }
     .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
-    .nav-links { display: none; gap: 2rem; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
     .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
     .nav-links a:hover { color: var(--green-dark); }
-    @media (min-width: 860px) { .nav-links { display: flex; } }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
 
     /* ---------- Buttons ---------- */
     .btn {
@@ -590,7 +590,7 @@
     "@id": "https://ailabs.co.nz",
     "name": "AiLabs",
     "url": "https://ailabs.co.nz",
-    "description": "Enquiry-to-Reply setup and a free AI search check for NZ small businesses.",
+    "description": "Fixed-price written work for NZ small businesses: a Tender Answer Library, Written Procedures and a Staff AI Rules Pack.",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Christchurch",
@@ -625,15 +625,14 @@
 </head>
 <body>
 
-<nav>
+<nav class="top" aria-label="Main">
   <a href="#" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
   <div class="nav-links">
-    <a href="#why">Why us</a>
-    <a href="#services">What we offer</a>
-    <a href="#how">How it works</a>
-        <a href="/blog/">Blog</a>
     <a href="/services">Services</a>
-    <a href="mailto:hello@ailabs.co.nz">Email us</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
   </div>
   <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
 </nav>
@@ -644,20 +643,20 @@
     <div class="hero-grid">
       <div class="hero-head">
         <span class="eyebrow">New Zealand</span>
-        <h1 class="display">AI that <span class="mark">works.</span><br>For businesses<br>that do.</h1>
-        <p class="alt-head hero-sub">Draft replies to your website enquiries, ready for you to approve. Plus a free check of how AI search reads your website.</p>
+        <h1 class="display">Written work<br>your business<br><span class="mark">keeps</span> and reuses.</h1>
+        <p class="alt-head hero-sub">Three fixed-price items, each a document you own. Everything is done by email and shared documents, so no calls or meetings are needed.</p>
         <div class="hero-cta-row">
-          <a href="/enquiry-to-reply.html" class="btn btn-primary">See Enquiry-to-Reply <span class="arrow">-></span></a>
+          <a href="/tender-answer-library.html" class="btn btn-primary">See the Tender Answer Library <span class="arrow">-></span></a>
           <a href="#services" class="btn btn-secondary">What we offer</a>
         </div>
       </div>
       <aside class="hero-aside" aria-label="What we offer">
-        <div class="stat-big">Drafts<em> only.</em></div>
-        <p>Enquiry-to-Reply logs each enquiry and drafts a reply. A person approves every reply. Nothing is sent automatically.</p>
+        <div class="stat-big">Drafts<em> you check.</em></div>
+        <p>Everything we deliver is a draft. A person at AiLabs checks it first, and you check it again before you use it.</p>
         <div class="chips">
-          <span class="chip">Enquiry-to-Reply</span>
-          <span class="chip">Set up in your own accounts</span>
-          <span class="chip">Free AI search check</span>
+          <span class="chip">Fixed price, one-off</span>
+          <span class="chip">No subscription</span>
+          <span class="chip">Free sample answers</span>
         </div>
       </aside>
     </div>
@@ -680,10 +679,10 @@
       <p class="alt-head">Each offer has a stated scope and a price you see before you commit. No account managers between you and the person doing the work.</p>
     </div>
     <div class="reasons">
-      <div class="reason reveal"><h3>Fixed, stated prices</h3><p>One paid offer, a one-off price. The quote says what is included and what the platform subscription is, if there is one.</p></div>
+      <div class="reason reveal"><h3>Fixed, stated prices</h3><p>Three paid offers, each a one-off price with no subscription. The quote says what is included.</p></div>
       <div class="reason reveal"><h3>Direct access</h3><p>You deal with us directly - no account managers, no handoffs.</p></div>
-      <div class="reason reveal"><h3>A person stays in charge</h3><p>Our tools draft. They do not send. Every reply is read and approved by someone in your business first.</p></div>
-      <div class="reason reveal"><h3>NZ-based</h3><p>Christchurch-based. You reach us by email and we reply in writing.</p></div>
+      <div class="reason reveal"><h3>You check the work</h3><p>Everything we deliver is a draft. You check it before you use it.</p></div>
+      <div class="reason reveal"><h3>NZ-based</h3><p>Christchurch-based. Everything is by email and shared documents, so no calls or in-person meetings are needed.</p></div>
     </div>
   </div>
 </section>
@@ -694,25 +693,41 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">What we offer</span>
-      <h2 class="display">One paid offer.<br>One free check.</h2>
-      <p class="alt-head">Each has a stated scope. The paid offer has a fixed price. These are new offers, so we have no case studies to show yet.</p>
+      <h2 class="display">Three offers.<br>One free sample.</h2>
+      <p class="alt-head">Each has a stated scope and a fixed price. These are new offers, so we have no case studies to show yet.</p>
     </div>
-    <div class="services-grid services-grid--2">
+    <div class="services-grid">
       <article class="service reveal">
         <div>
           <div class="glyph">◆</div>
-          <h3>Enquiry-to-Reply - NZ$1,950</h3>
-          <p>One-off setup. Each enquiry from your website form is logged in a sheet you own, and a reply is drafted for you to approve. A person approves every reply. Includes 30 days of fix-only support. <a href="/enquiry-to-reply.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">See what is included →</a></p>
+          <h3>Tender Answer Library - NZ$1,950</h3>
+          <p>Up to 40 reusable draft answers to common tender and supplier-form questions, built from your own past tenders and documents, each showing its source. You check every answer before you use it. <a href="/tender-answer-library.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">See what is included →</a></p>
         </div>
-        <span class="num">01 / Setup</span>
+        <span class="num">01 / Main offer</span>
       </article>
       <article class="service reveal">
         <div>
           <div class="glyph">▢</div>
-          <h3>Free AI search check</h3>
-          <p>We look at the public pages of your website and send up to three findings worth fixing. No score, no obligation. <a href="/ai-search-check.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">How to ask for it →</a></p>
+          <h3>Written Procedures - NZ$1,200</h3>
+          <p>Five step-by-step written procedures in Word and PDF, built from your voice notes, written notes or screen recordings, with one round of changes. <a href="/written-procedures.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">See what is included →</a></p>
         </div>
-        <span class="num">02 / Free</span>
+        <span class="num">02 / Five procedures</span>
+      </article>
+      <article class="service reveal">
+        <div>
+          <div class="glyph">■</div>
+          <h3>Staff AI Rules Pack - NZ$690</h3>
+          <p>A plain-English AI-use policy template, a one-page staff card and a register of your AI tools. A template, not legal advice. Needs none of your business data. <a href="/staff-ai-rules-pack.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">See what is included →</a></p>
+        </div>
+        <span class="num">03 / Template pack</span>
+      </article>
+      <article class="service reveal">
+        <div>
+          <div class="glyph">▢</div>
+          <h3>Free sample tender answers</h3>
+          <p>Three draft answers written from your public website only. Limited number each month, no obligation, no promise of results. <a href="/free-sample-tender-answers.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;">How to ask for them →</a></p>
+        </div>
+        <span class="num">04 / Free</span>
       </article>
     </div>
   </div>
@@ -725,9 +740,9 @@
       <h2 class="display">Three steps.<br>No drawn-out process.</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><div class="step-num">01</div><div><h3>You reach out</h3><p>Tell us where time gets lost, by email or the contact form. We reply in writing. A call is optional and by arrangement. Free, no pitch, no pressure.</p></div></div>
+      <div class="step reveal"><div class="step-num">01</div><div><h3>You reach out</h3><p>Tell us which offer interests you, by email or the contact form. We reply in writing. No calls or meetings needed. Free, no pitch, no pressure.</p></div></div>
       <div class="step reveal"><div class="step-num">02</div><div><h3>We agree it in writing</h3><p>A written quote with a fixed price and a clear scope. Nothing starts until you have agreed to it.</p></div></div>
-      <div class="step reveal"><div class="step-num">03</div><div><h3>You stay in control</h3><p>We build it in your own accounts and send a written handover guide. Your people make the decisions.</p></div></div>
+      <div class="step reveal"><div class="step-num">03</div><div><h3>You check and keep it</h3><p>We send the finished documents by email or a shared folder. You check them before you use them, and they are yours to keep and edit.</p></div></div>
     </div>
   </div>
 </section>
@@ -737,11 +752,11 @@
     <div class="about-grid reveal">
       <div>
         <span class="eyebrow">Who we are</span>
-        <h2 class="display" style="margin-top:1.5rem;">Built by someone<br>who's been in<br>the engine room.</h2>
+        <h2 class="display" style="margin-top:1.5rem;">A small NZ studio<br>that writes reusable<br>business documents.</h2>
       </div>
       <div class="about-body">
-        <p>Dan spent seven years as a Service Delivery Manager at a Christchurch IT firm - managing technology for the kind of businesses AiLabs now serves. He's seen firsthand where time gets wasted, where things break, and what a business owner actually needs from their tech.</p>
-        <p>AiLabs is what happens when that experience meets AI. Someone who knows NZ SMBs and the tech they run on, and who you deal with directly.</p>
+        <p>AiLabs is a one-person studio in Christchurch. AI agents draft the work; the owner reviews it and delivers it, and you deal with them directly by email.</p>
+        <p>We write documents. We don't provide IT services, and at this time we are not taking on IT-services and technology-services firms, or health practices as clients.</p>
       </div>
     </div>
   </div>
@@ -752,7 +767,7 @@
   <div class="wrap">
     <span class="eyebrow" style="background:rgba(22,51,0,0.12); color:var(--green-dark);">Get started</span>
     <h2 class="display" style="margin-top:1.25rem;">Ready to talk<br>it through?</h2>
-    <p class="alt-head">Drop us a message, or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. Tell us how enquiries reach you today and we'll say plainly whether we can help. No pitch, no obligation.</p>
+    <p class="alt-head">Drop us a message, or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. Tell us which offer interests you and we'll say plainly whether it fits. No pitch, no obligation.</p>
     <button type="button" class="btn btn-dark" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
   </div>
 </section>
@@ -760,8 +775,10 @@
 <footer>
   <a href="#" class="logo">AiLabs<span class="logo-dot"></span></a>
   <nav class="footer-legal" aria-label="Legal">
-    <a href="/enquiry-to-reply.html">Enquiry-to-Reply</a>
-    <a href="/ai-search-check.html">Free AI search check</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
     <a href="data-deletion.html">Data deletion</a>
@@ -775,7 +792,7 @@
     <button type="button" class="modal-close" data-modal-close aria-label="Close">×</button>
     <div class="modal-head">
       <h2 id="bookModalTitle">Get in touch</h2>
-      <p id="bookModalSubtitle">Drop your details and we'll check out your site. No pitch, no pressure.</p>
+      <p id="bookModalSubtitle">Tell us what you need and we'll reply by email. No pitch, no pressure.</p>
     </div>
     <form class="contact-form" id="contactForm">
       <!-- honeypot: hidden from real users, bots fill it -->
@@ -794,8 +811,8 @@
         <input id="contactWebsite" type="url" placeholder="e.g. https://example.co.nz" autocomplete="url" required maxlength="500" />
       </div>
       <div>
-        <label for="contactCostSavings">What are you trying to save costs on? (optional)</label>
-        <textarea id="contactCostSavings" placeholder="e.g. manual data entry, customer support, reporting..." maxlength="2000"></textarea>
+        <label for="contactCostSavings">What would you like help with? (optional)</label>
+        <textarea id="contactCostSavings" placeholder="e.g. tender answers, written procedures, AI rules for staff..." maxlength="2000"></textarea>
       </div>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAADELfsxMfg5_wYaR" data-theme="light"></div>
       <div class="form-actions">
@@ -829,7 +846,7 @@
       <div class="form-actions">
         <button id="policySend" type="button" class="btn btn-primary">Send me the template <span class="arrow">-></span></button>
       </div>
-      <p style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem">We'll only email you the template.</p>
+      <p style="font-size:0.78rem;color:var(--ink-soft);text-align:center;margin-top:0.5rem">We'll email you the template and keep your details to reply to you.</p>
     </form>
     <div id="policySuccess" hidden></div>
   </div>
@@ -841,9 +858,9 @@
     const target = document.getElementById('valueTarget');
     const phrases = [
         "<span class='mark'>Built in NZ</span> for NZ SMBs",
-        "A person <span class='mark'>approves</span> every reply",
-        "Automate the <span class='mark'>boring</span> parts",
-        "Stop doing it <span class='mark'>the hard way</span>"
+        "A person <span class='mark'>checks</span> every draft",
+        "Fixed price, <span class='mark'>one-off</span>",
+        "By email, <span class='mark'>no meetings</span> needed"
     ];
     let index = 0;
 
@@ -961,7 +978,7 @@
         '<polyline points="20,34 28,42 44,24"/>' +
         '</svg>' +
         '<h3 style="font-family:var(--display);font-weight:900;font-size:1.6rem;margin-bottom:0.5rem;">Detected incoming message. Beep boop beep. Notifying the human.</h3>' +
-        '<p style="color:var(--ink-soft);">We\'ll come back with ideas that fit your business. Talk soon.</p>' +
+        '<p style="color:var(--ink-soft);">We\'ll reply by email.</p>' +
         '</div>';
     } catch (err) {
       sendBtn.disabled = false;

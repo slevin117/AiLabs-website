@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Written Procedures: five step-by-step procedures from your recordings | AiLabs</title>
+  <meta name="description" content="Five written, step-by-step procedures built from your voice notes, written notes or screen recordings. NZ$1,200 one-off, delivered by email." />
+  <link rel="canonical" href="https://ailabs.co.nz/written-procedures.html" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <meta property="og:title" content="Written Procedures: five step-by-step procedures from your recordings | AiLabs" />
+  <meta property="og:description" content="Five written, step-by-step procedures built from your voice notes, written notes or screen recordings. NZ$1,200 one-off, delivered by email." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/written-procedures.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Written Procedures: five step-by-step procedures from your recordings | AiLabs" />
+  <meta name="twitter:description" content="Five written, step-by-step procedures built from your voice notes, written notes or screen recordings. NZ$1,200 one-off, delivered by email." />
+  <meta name="twitter:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/written-procedures.html#service",
+  "name": "Written Procedures",
+  "description": "Five written step-by-step procedures in Word and PDF, built from a client's voice notes, written notes or screen recordings, with one indexed handbook file and one round of changes. Delivered by email.",
+  "url": "https://ailabs.co.nz/written-procedures.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": {
+    "@type": "Offer",
+    "price": "1200",
+    "priceCurrency": "NZD",
+    "url": "https://ailabs.co.nz/written-procedures.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you need to meet or call us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the price fixed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NZ$1,200 covers five procedures as a one-off price, quoted in writing before you commit. There is no subscription."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my recordings show customer information?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Please avoid it. Blur customer screens and passwords, or send a voice note instead. If you are unsure, ask us before you send anything."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can staff use them straight away?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not before you check them. They are drafts built from your recordings, with unclear steps marked for you to confirm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which tools handle our files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Before you sign, we tell you in writing which tools and providers handle your files, and where. You decide whether to go ahead. We use your files only to produce your procedures, and delete or hand back your files at an agreed date, or on your written request, whichever is sooner."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new offer. The sample above is made up and is labelled as such."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">Services</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Written Procedures</span>
+    <h1 class="display">Five step-by-step procedures from your voice notes or recordings.</h1>
+    <p class="alt-head">How your business does things often lives in one person's head. You record or write it down roughly, and we turn it into clear written procedures your staff can follow. Everything is done by email and shared documents, so no calls or meetings are needed.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Written%20Procedures">Ask about Written Procedures</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$1,200</div>
+      <p class="note">For five procedures. One-off, fixed price, quoted in writing before you commit. No subscription.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span><strong>Five written procedures</strong> in Word and PDF.</span></li>
+      <li><span>Each has a purpose, who does it, numbered steps, decision points, &ldquo;check this&rdquo; points and a review date.</span></li>
+      <li><span>Every step is based on what you recorded or wrote. Anything unclear is <strong>marked for you to confirm</strong>.</span></li>
+      <li><span><strong>One indexed handbook file</strong> that brings the five together.</span></li>
+      <li><span><strong>One round of changes</strong> by comment after delivery.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>Voice notes, written notes or screen recordings for five tasks, up to 20 minutes each.</span></li>
+      <li><span>Recordings that <strong>don't show customer details or passwords</strong>. If your screen shows them, blur them first or send a voice note instead.</span></li>
+      <li><span>A short written intake form, which we email you first.</span></li>
+    </ul>
+    <p class="note">Scope is confirmed in writing before you pay. Please avoid showing customer details, passwords, or staff names and voices in recordings. You send files only after a written agreement is signed.</p>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us</strong> the five tasks you want written up. We reply with a plain yes or no on fit.</li>
+      <li><strong>A written quote and a signed agreement.</strong> We don't start work or take files before it is signed.</li>
+      <li><strong>You upload your notes or recordings</strong> to a shared folder.</li>
+      <li><strong>We draft the procedures.</strong> A person at AiLabs checks each step against what you recorded.</li>
+      <li><strong>Delivery by email,</strong> then one round of changes by comment.</li>
+      <li><strong>Your files are deleted or handed back</strong> at an agreed date, or on your written request, whichever is sooner.</li>
+    </ol>
+  </div>
+</section>
+<section id="sample">
+  <div class="wrap narrow">
+    <h2 class="display">A sample layout</h2>
+    <div class="card">
+      <p class="note"><strong>Illustration only.</strong> Made up for a fictional business to show the layout. It is not a real business or a real client.</p>
+      <h3>Procedure: opening the depot for the day</h3>
+      <p class="note"><span class="mono">Purpose:</span> make sure the depot is safe and ready before the first job. <span class="mono">Who:</span> the first person in. <span class="mono">Review date:</span> shown on each page.</p>
+      <ol class="steps">
+        <li>Unlock the roller door and switch on the main power.</li>
+        <li>Walk the floor and check for anything left out overnight.</li>
+        <li>Open the job sheet for the day and put today's jobs in order.</li>
+        <li><strong>Decision:</strong> if a job is missing parts, mark it &ldquo;waiting&rdquo; and tell the office.</li>
+        <li><strong>Check this:</strong> please confirm who restarts the compressor.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+<section id="checking">
+  <div class="wrap narrow">
+    <h2 class="display">The procedures are drafts. You check them.</h2>
+    <ul class="checks">
+      <li><span>They are built from your own recordings. You check each procedure and confirm the marked points before staff use it.</span></li>
+      <li><span>We can't know how your business really works beyond what you tell us.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>A promise of results. We make no claim about time saved, fewer mistakes or return on spend.</span></li>
+      <li><span>IT support procedures or technical documentation.</span></li>
+      <li><span>Legal, safety or regulatory advice. A procedure records how you do something. It does not say your way is the right one.</span></li>
+      <li><span>A subscription or a monthly service.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>This is a new offer. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Do you need to meet or call us?</summary><p>No. Everything is by email and shared documents.</p></details>
+    <details><summary>Is the price fixed?</summary><p>Yes. NZ$1,200 covers five procedures as a one-off price, quoted in writing before you commit. There is no subscription.</p></details>
+    <details><summary>What if my recordings show customer information?</summary><p>Please avoid it. Blur customer screens and passwords, or send a voice note instead. If you are unsure, ask us before you send anything.</p></details>
+    <details><summary>Can staff use them straight away?</summary><p>Not before you check them. They are drafts built from your recordings, with unclear steps marked for you to confirm.</p></details>
+    <details><summary>Which tools handle our files?</summary><p>Before you sign, we tell you in writing which tools and providers handle your files, and where. You decide whether to go ahead. We use your files only to produce your procedures, and delete or hand back your files at an agreed date, or on your written request, whichever is sooner.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new offer. The sample above is made up and is labelled as such.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us the tasks you would like written up and we'll reply with a plain yes or no on whether this fits.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Written%20Procedures">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other offers: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>

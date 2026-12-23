@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services — AiLabs</title>
-  <meta name="description" content="Enquiry-to-Reply for NZ$1,950 and a free AI search check. Christchurch-based, stated scope and a fixed price." />
+  <meta name="description" content="Tender Answer Library NZ$1,950, Written Procedures NZ$1,200 and Staff AI Rules Pack NZ$690, plus free sample tender answers. Fixed price, delivered by email." />
   <link rel="canonical" href="https://ailabs.co.nz/services" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <meta property="og:title" content="Services — AiLabs" />
-  <meta property="og:description" content="Enquiry-to-Reply for NZ$1,950 and a free AI search check. Christchurch-based, stated scope and a fixed price." />
+  <meta property="og:description" content="Tender Answer Library NZ$1,950, Written Procedures NZ$1,200 and Staff AI Rules Pack NZ$690, plus free sample tender answers. Fixed price, delivered by email." />
   <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <meta property="og:url" content="https://ailabs.co.nz/services" />
   <meta property="og:type" content="website" />
@@ -76,10 +76,10 @@
       display: inline-flex; align-items: baseline; gap: 0.1rem;
     }
     .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
-    .nav-links { display: none; gap: 2rem; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
     .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
     .nav-links a:hover { color: var(--green-dark); }
-    @media (min-width: 860px) { .nav-links { display: flex; } }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
 
     /* ---------- Buttons ---------- */
     .btn {
@@ -448,12 +448,14 @@
 </head>
 <body>
 
-<nav>
+<nav class="top" aria-label="Main">
   <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
   <div class="nav-links">
-    <a href="#offers">Offers</a>
-    <a href="/enquiry-to-reply.html">Enquiry-to-Reply</a>
-    <a href="/blog/">Blog</a>
+    <a href="/services">Services</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
   </div>
   <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
 </nav>
@@ -463,18 +465,18 @@
     <div class="hero-inner">
       <div class="reveal">
         <span class="eyebrow hero-label">AiLabs Services</span>
-        <h1 class="display hero-head">One offer.<br>One free check.</h1>
-        <p class="hero-sub">Draft replies to your website enquiries, ready for you to approve, set up for a fixed price. Plus a free check of how AI search reads your website.</p>
+        <h1 class="display hero-head">Three offers.<br>One free sample.</h1>
+        <p class="hero-sub">Written work your business keeps and reuses, for a fixed one-off price. Everything is done by email and shared documents, so no calls or meetings are needed.</p>
         <div class="hero-ctas">
           <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
           <a href="#offers" class="btn btn-secondary">See the offers</a>
         </div>
       </div>
       <div class="hero-aside reveal">
-        <div class="hero-aside-num">Drafts<em> only</em></div>
-        <p>Our tools draft. A person in your business approves every reply.</p>
+        <div class="hero-aside-num">Drafts<em> you check</em></div>
+        <p>Everything we deliver is a draft. You check it before you use it.</p>
         <ul class="hero-aside-list">
-          <li>Fixed price, quoted in writing first</li>
+          <li>Fixed price, one-off, quoted in writing first</li>
           <li>Christchurch-based, direct access</li>
           <li>New offers: no case studies yet, and we say so</li>
         </ul>
@@ -487,27 +489,63 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow">What we offer</span>
-      <h2 class="display">One paid offer,<br>stated plainly.</h2>
-      <p class="alt-head">We will tell you plainly if it does not fit your business. Work is done in writing and in your own accounts, so nothing needs to be scheduled.</p>
+      <h2 class="display">Three paid offers,<br>stated plainly.</h2>
+      <p class="alt-head">We will tell you plainly if it does not fit your business. Work is done by email and shared documents, so nothing needs to be scheduled. At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</p>
     </div>
     <div class="audit-grid" style="grid-template-columns:1fr;">
 
       <div class="audit-card audit-card--dark reveal">
-        <div class="audit-tier">One-off setup</div>
+        <div class="audit-tier">Main offer · one-off</div>
         <div class="audit-card-body">
-          <h3>Enquiry-to-Reply</h3>
+          <h3>Tender Answer Library</h3>
           <div class="audit-price">NZ$1,950</div>
-          <p class="audit-desc" style="color:rgba(247,248,244,0.7);font-size:0.95rem;">Draft replies to your website enquiries, ready for you to approve. Each enquiry that arrives through your website form is logged in a sheet you own, a reply is drafted, and a reminder fires if nobody follows up.</p>
+          <p class="audit-desc" style="color:rgba(247,248,244,0.7);font-size:0.95rem;">Reusable draft answers to common tender and supplier-form questions, built from your own past tenders and documents.</p>
           <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
           <ul class="audit-deliverables">
-            <li>Each website form enquiry logged in a sheet you own</li>
-            <li>A reply drafted for a person to approve</li>
-            <li>A reminder if nobody follows up</li>
-            <li>30 days of fix-only support, then fixes at a fixed price</li>
+            <li>Up to 40 draft answers, each showing its source document</li>
+            <li>A gap list of questions your documents don't yet answer</li>
+            <li>A bid/no-bid checklist, a requirements-matrix template and a short how-to</li>
+            <li>One round of changes by email</li>
           </ul>
-          <div class="audit-meta">Drafts only. Nothing is sent automatically.</div>
+          <div class="audit-meta">Drafts you check before use. No promise of results.</div>
         </div>
-        <a href="/enquiry-to-reply.html" class="btn" style="background:var(--green);color:var(--green-dark);">See Enquiry-to-Reply <span class="arrow">-></span></a>
+        <a href="/tender-answer-library.html" class="btn" style="background:var(--green);color:var(--green-dark);">See the Tender Answer Library <span class="arrow">-></span></a>
+      </div>
+
+      <div class="audit-card reveal">
+        <div class="audit-tier">One-off</div>
+        <div class="audit-card-body">
+          <h3>Written Procedures</h3>
+          <div class="audit-price">NZ$1,200</div>
+          <p class="audit-desc" style="font-size:0.95rem;">Five step-by-step written procedures, built from your voice notes, written notes or screen recordings.</p>
+          <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
+          <ul class="audit-deliverables">
+            <li>Five procedures in Word and PDF</li>
+            <li>Unclear steps marked for you to confirm</li>
+            <li>One indexed handbook file</li>
+            <li>One round of changes by comment</li>
+          </ul>
+          <div class="audit-meta">For five procedures. Drafts you check before staff use them.</div>
+        </div>
+        <a href="/written-procedures.html" class="btn" style="background:var(--green);color:var(--green-dark);">See Written Procedures <span class="arrow">-></span></a>
+      </div>
+
+      <div class="audit-card reveal">
+        <div class="audit-tier">One-off</div>
+        <div class="audit-card-body">
+          <h3>Staff AI Rules Pack</h3>
+          <div class="audit-price">NZ$690</div>
+          <p class="audit-desc" style="font-size:0.95rem;">Plain written rules for how staff use AI tools, tailored to the tools you use. Needs none of your business data.</p>
+          <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
+          <ul class="audit-deliverables">
+            <li>A two-page AI-use policy template</li>
+            <li>A one-page staff card on what never goes into an AI tool</li>
+            <li>A register of your AI tools with settings to check</li>
+            <li>One round of changes by email</li>
+          </ul>
+          <div class="audit-meta">A plain-English template, not legal advice.</div>
+        </div>
+        <a href="/staff-ai-rules-pack.html" class="btn" style="background:var(--green);color:var(--green-dark);">See the Staff AI Rules Pack <span class="arrow">-></span></a>
       </div>
 
     </div>
@@ -519,16 +557,16 @@
     <div class="project-card reveal">
       <div class="project-card-left">
         <span class="project-badge">Free</span>
-        <h3>AI search check</h3>
-        <p>We look at the public pages of your website and send up to three findings worth fixing, such as missing contact links or unreadable page titles. There is no score and no obligation.</p>
-        <a href="/ai-search-check.html" class="btn btn-primary" style="align-self:flex-start;margin-top:0.75rem;">How to ask for it <span class="arrow">-></span></a>
+        <h3>Three sample tender answers</h3>
+        <p>Send us your website address and we draft three answers to common tender and supplier-form questions, using only what is public on your website. We take a limited number each month and may decline any request. No obligation.</p>
+        <a href="/free-sample-tender-answers.html" class="btn btn-primary" style="align-self:flex-start;margin-top:0.75rem;">How to ask for them <span class="arrow">-></span></a>
       </div>
       <div class="project-card-right">
         <div class="audit-deliverable-label">What it is not</div>
         <ul class="project-deliverables">
-          <li>A promise that AI tools will recommend your business</li>
-          <li>A ranking, traffic or return-on-spend claim</li>
-          <li>Legal advice or a compliance check</li>
+          <li>A promise of results of any kind</li>
+          <li>Finished answers: they are drafts you check</li>
+          <li>Legal advice</li>
         </ul>
       </div>
     </div>
@@ -539,7 +577,7 @@
   <div class="wrap">
     <span class="eyebrow">Get started</span>
     <h2 class="display">Not sure<br>which fits?</h2>
-    <p class="alt-head">Tell us how enquiries reach you today and we'll say plainly whether we can help. Or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. No pitch, no obligation.</p>
+    <p class="alt-head">Tell us which offer interests you and we'll say plainly whether it fits. Or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. No pitch, no obligation.</p>
     <div class="cta-actions">
       <button type="button" class="btn btn-dark" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
       <a href="/" class="btn btn-secondary">Back to main site</a>
@@ -550,8 +588,10 @@
 <footer>
   <a href="/" class="logo">AiLabs<span class="logo-dot"></span></a>
   <nav class="footer-legal" aria-label="Legal">
-    <a href="/enquiry-to-reply.html">Enquiry-to-Reply</a>
-    <a href="/ai-search-check.html">Free AI search check</a>
+    <a href="/tender-answer-library.html">Tender Answer Library</a>
+    <a href="/written-procedures.html">Written Procedures</a>
+    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
+    <a href="/free-sample-tender-answers.html">Free samples</a>
     <a href="privacy.html">Privacy</a>
     <a href="terms.html">Terms</a>
     <a href="data-deletion.html">Data deletion</a>
@@ -565,7 +605,7 @@
     <button type="button" class="modal-close" data-modal-close aria-label="Close">×</button>
     <div class="modal-head">
       <h2 id="bookModalTitle">Get in touch</h2>
-      <p id="bookModalSubtitle">Drop your details and we'll check out your site. No pitch, no pressure.</p>
+      <p id="bookModalSubtitle">Tell us what you need and we'll reply by email. No pitch, no pressure.</p>
     </div>
     <form class="contact-form" id="contactForm">
       <input id="contactHoneypot" name="website2" tabindex="-1" autocomplete="off"
@@ -583,8 +623,8 @@
         <input id="contactWebsite" type="url" placeholder="e.g. https://example.co.nz" autocomplete="url" required maxlength="500" />
       </div>
       <div>
-        <label for="contactCostSavings">What are you trying to save costs on? (optional)</label>
-        <textarea id="contactCostSavings" placeholder="e.g. manual data entry, customer support, reporting..." maxlength="2000"></textarea>
+        <label for="contactCostSavings">What would you like help with? (optional)</label>
+        <textarea id="contactCostSavings" placeholder="e.g. tender answers, written procedures, AI rules for staff..." maxlength="2000"></textarea>
       </div>
       <div class="cf-turnstile" data-sitekey="0x4AAAAAADELfsxMfg5_wYaR" data-theme="light"></div>
       <div class="form-actions">
@@ -677,7 +717,7 @@
         '<polyline points="20,34 28,42 44,24"/>' +
         '</svg>' +
         '<h3 style="font-family:var(--display);font-weight:900;font-size:1.6rem;margin-bottom:0.5rem;">Detected incoming message. Beep boop beep. Notifying the human.</h3>' +
-        '<p style="color:var(--ink-soft);">We\'ll come back with ideas that fit your business. Talk soon.</p>' +
+        '<p style="color:var(--ink-soft);">We\'ll reply by email.</p>' +
         '</div>';
     } catch (err) {
       sendBtn.disabled = false;
