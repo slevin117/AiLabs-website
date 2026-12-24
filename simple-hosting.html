@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Hosting: low-cost hosting set up in your name | AiLabs</title>
+  <meta name="description" content="We set up low-cost hosting for a simple website in an account in your name, NZ$190 one-off. Optional small-changes care at NZ$39 a month." />
+  <link rel="canonical" href="https://ailabs.co.nz/simple-hosting.html" />
+  <meta property="og:title" content="Simple Hosting: low-cost hosting set up in your name | AiLabs" />
+  <meta property="og:description" content="We set up low-cost hosting for a simple website in an account in your name, NZ$190 one-off. Optional small-changes care at NZ$39 a month." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/simple-hosting.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+    @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+    .svc h3 { margin-top: 0; }
+    .svc-price { font-family: var(--display); font-weight: 900; font-size: 1.6rem; color: var(--green-dark); margin: .25rem 0 .6rem; }
+    .svc a { display: inline-block; margin-top: .9rem; font-weight: 600; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/simple-hosting.html#service",
+  "name": "Simple Hosting",
+  "description": "Set-up of low-cost static website hosting in an account owned by the client, with an optional monthly care add-on for small text changes, for simple sites only.",
+  "url": "https://ailabs.co.nz/simple-hosting.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Hosting set-up, one-off",
+      "price": "190",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/simple-hosting.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Care add-on, monthly",
+      "price": "39",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/simple-hosting.html",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": "39",
+        "priceCurrency": "NZD",
+        "unitText": "MONTH"
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who owns the hosting account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You do. It is in your name, and you pay the host directly for any paid plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can we leave?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The hosting is already yours. Either of us can end the optional care add-on with 30 days' written notice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you watch the site for problems?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The care add-on covers small changes you ask for, not monitoring."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to meet or call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new service and we would rather say so than invent proof."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Websites</span>
+    <h1 class="display">Low-cost hosting for a simple website, set up in your name.</h1>
+    <p class="alt-head">Many simple business websites can run on low-cost or free hosting plans. We move a simple site onto one, in an account you own, so you are not locked in to us. Small monthly text changes are an optional extra.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Simple%20Hosting">Ask about Simple Hosting</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$190 one-off</div>
+      <p class="note">One-off set-up for one simple site, for businesses. You pay any hosting plan fees directly to the host.</p>
+      <h3>Optional care add-on, separate from the set-up</h3>
+      <div class="price">NZ$39 a month</div>
+      <p class="note">Not required. Up to 30 minutes of small text or photo changes a month, requested by email. Either of us can end it with 30 days' written notice. We take at most five care clients at a time.</p>
+      <p class="note">Fixed price, quoted in writing before you commit. Scope is confirmed in writing before you pay.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span>Your simple site set up on a low-cost hosting plan, in an <strong>account in your name</strong>.</span></li>
+      <li><span>Your domain pointed to it, with the site served over HTTPS.</span></li>
+      <li><span>A written handover sheet: where the site lives, who can log in, and how to move it later.</span></li>
+      <li><span><strong>Optional care add-on:</strong> up to 30 minutes of small changes a month, requested by email.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>A simple site we built, or the files of a simple static site.</span></li>
+      <li><span>Access to your domain settings for the move, removed when it is done.</span></li>
+      <li><span><strong>DNS safety:</strong> we change only the website records; your email records are left alone. DNS changes happen only with your written OK, at a time we agree.</span></li>
+      <li><span>Payment of any hosting plan fees directly to the host.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us</strong> your website address. We reply in writing with a plain yes or no on fit.</li>
+      <li><strong>A written quote</strong> and <strong>a signed agreement</strong> before any work starts.</li>
+      <li><strong>We set up the hosting</strong> in an account in your name and move the site. We change the website records only, with your written OK, at a time we agree.</li>
+      <li><strong>You check the live site</strong> and we send the handover sheet. We remove our access.</li>
+      <li><strong>If you choose the care add-on,</strong> you email change requests and we make them in our working hours, which are evenings and weekends.</li>
+    </ol>
+  </div>
+</section>
+<section id="care">
+  <div class="wrap narrow">
+    <h2 class="display">About the care add-on</h2>
+    <ul class="checks">
+      <li><span>It covers small changes only: wording, a photo, opening hours, a phone number.</span></li>
+      <li><span>It is not monitoring, backup management or emergency support, and there is no response-time promise.</span></li>
+      <li><span>The host, not AiLabs, runs the servers. If the host has an outage, the host fixes it.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>Hosting for online shops, booking systems, WordPress or other sites with logins and databases.</span></li>
+      <li><span>Email hosting or domain registration.</span></li>
+      <li><span>A promise that the site will always be available. That depends on the host.</span></li>
+      <li><span>IT support.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>We work evenings and weekends, by email only, so this does not suit a business that needs fast changes.</span></li>
+      <li><span>We take at most five care add-on clients at a time.</span></li>
+      <li><span>This is a new service. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Who owns the hosting account?</summary><p>You do. It is in your name, and you pay the host directly for any paid plan.</p></details>
+    <details><summary>Can we leave?</summary><p>Yes. The hosting is already yours. Either of us can end the optional care add-on with 30 days' written notice.</p></details>
+    <details><summary>Do you watch the site for problems?</summary><p>No. The care add-on covers small changes you ask for, not monitoring.</p></details>
+    <details><summary>Do we need to meet or call?</summary><p>No. Everything is by email and shared documents.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new service and we would rather say so than invent proof.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us your website address and we will reply with a plain yes or no on whether it suits simple hosting.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Simple%20Hosting">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other services: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>

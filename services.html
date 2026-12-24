@@ -1,777 +1,319 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-NZ">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Services — AiLabs</title>
-  <meta name="description" content="Tender Answer Library NZ$1,950, Written Procedures NZ$1,200 and Staff AI Rules Pack NZ$690, plus free sample tender answers. Fixed price, delivered by email." />
+  <title>All services | AiLabs</title>
+  <meta name="description" content="Fixed-price AiLabs services for NZ small businesses, by email: websites, security and readiness checks, automations and documents." />
   <link rel="canonical" href="https://ailabs.co.nz/services" />
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-  <meta property="og:title" content="Services — AiLabs" />
-  <meta property="og:description" content="Tender Answer Library NZ$1,950, Written Procedures NZ$1,200 and Staff AI Rules Pack NZ$690, plus free sample tender answers. Fixed price, delivered by email." />
+  <meta property="og:title" content="All services | AiLabs" />
+  <meta property="og:description" content="Fixed-price AiLabs services for NZ small businesses, by email: websites, security and readiness checks, automations and documents." />
   <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
   <meta property="og:url" content="https://ailabs.co.nz/services" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AiLabs" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
-  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --ink: #0e0f0c;
-      --ink-soft: #454745;
-      --ink-dim: #868685;
-      --bg: #f7f8f4;
-      --surface: #ffffff;
-      --green: #9fe870;
-      --green-dark: #163300;
-      --green-hover: #cdffad;
-      --mint: #e2f6d5;
-      --light: #e8ebe6;
-      --border: rgba(14,15,12,0.12);
-      --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
       --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
       --body: 'Inter', 'Helvetica', Arial, sans-serif;
       --mono: 'JetBrains Mono', ui-monospace, monospace;
     }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    body {
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--body);
-      font-weight: 500;
-      font-size: 1.0625rem;
-      line-height: 1.5;
-      font-feature-settings: "calt" 1, "ss01" 1;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
     ::selection { background: var(--green); color: var(--green-dark); }
-    [hidden] { display: none !important; }
-
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
     .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
-    section { padding: 7rem 0; position: relative; }
-
-    /* ---------- Nav ---------- */
-    nav {
-      position: sticky; top: 0; z-index: 100;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1rem 1.75rem;
-      background: rgba(247,248,244,0.97);
-      backdrop-filter: saturate(140%) blur(14px);
-      border-bottom: 1px solid var(--border);
-    }
-    .logo {
-      font-family: var(--display);
-      font-weight: 900;
-      font-size: 1.4rem;
-      letter-spacing: -0.03em;
-      line-height: 1;
-      text-decoration: none;
-      color: var(--ink);
-      display: inline-flex; align-items: baseline; gap: 0.1rem;
-    }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
     .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
     nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
     .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
     .nav-links a:hover { color: var(--green-dark); }
     @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
-
-    /* ---------- Buttons ---------- */
-    .btn {
-      display: inline-flex; align-items: center; gap: 0.55rem;
-      font-family: var(--body);
-      font-weight: 600;
-      font-size: 1rem;
-      padding: 0.9rem 1.6rem;
-      border-radius: 9999px;
-      border: 0;
-      text-decoration: none;
-      cursor: pointer;
-      transition: transform 0.18s ease, background 0.2s ease;
-      will-change: transform;
-    }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
     .btn-primary { background: var(--green); color: var(--green-dark); }
     .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
-    .btn-primary:active { transform: scale(0.96); }
-    .btn-secondary { background: rgba(22, 51, 0, 0.08); color: var(--ink); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
     .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
-    .btn-secondary:active { transform: scale(0.96); }
-    .btn-dark { background: var(--ink); color: var(--bg); }
-    .btn-dark:hover { transform: scale(1.05); background: #1c1d1a; }
-    .btn-dark:active { transform: scale(0.96); }
-    .btn .arrow { display: inline-block; transition: transform 0.2s ease; }
-    .btn:hover .arrow { transform: translateX(3px); }
-
-    /* ---------- Labels ---------- */
-    .eyebrow {
-      display: inline-flex; align-items: center; gap: 0.6rem;
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--ink-soft);
-      padding: 0.45rem 0.85rem;
-      border-radius: 9999px;
-      background: var(--mint);
-    }
-    .eyebrow::before {
-      content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark);
-    }
-
-    /* ---------- Typography ---------- */
-    .display {
-      font-family: var(--display);
-      font-weight: 900;
-      line-height: 0.85;
-      letter-spacing: -0.02em;
-    }
-    .alt-head {
-      font-family: var(--body);
-      font-weight: 600;
-      font-size: clamp(1.15rem, 1.6vw, 1.35rem);
-      line-height: 1.4;
-      color: var(--ink-soft);
-      max-width: 56ch;
-    }
-    .mark {
-      display: inline-block;
-      background: var(--green);
-      color: var(--green-dark);
-      padding: 0.02em 0.22em 0.14em;
-      border-radius: 0.16em;
-      line-height: 0.9;
-      margin: 0 0.02em;
-      transform: translateY(-0.015em);
-    }
-    h2 { font-family: var(--display); font-weight: 900; font-size: clamp(2.4rem, 5vw, 4.5rem); letter-spacing: -0.02em; line-height: 0.9; }
-    h3 { font-family: var(--body); font-weight: 700; font-size: 1.15rem; line-height: 1.3; }
-    p { line-height: 1.6; color: var(--ink-soft); }
-
-    /* ---------- Section head ---------- */
-    .section-head { display: grid; gap: 1.25rem; margin-bottom: 3.5rem; }
-    .section-head .alt-head { margin-top: 0.5rem; }
-
-    /* ---------- Reveal ---------- */
-    .reveal { opacity: 1; transform: none; }
-    .js-reveal .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
-    .js-reveal .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    /* ---------- Hero ---------- */
-    #hero { padding: 5rem 0 6rem; }
-    .hero-inner { display: grid; gap: 2.5rem; }
-    @media (min-width: 860px) {
-      .hero-inner { grid-template-columns: 1fr 1fr; align-items: center; gap: 4rem; }
-    }
-    .hero-label { margin-bottom: 1.25rem; }
-    .hero-head { font-size: clamp(3rem, 6vw, 5.5rem); margin-top: 1rem; }
-    .hero-sub { font-size: clamp(1.1rem, 1.5vw, 1.3rem); color: var(--ink-soft); margin-top: 1.5rem; max-width: 46ch; line-height: 1.5; font-weight: 600; }
-    .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
-    .hero-aside {
-      background: var(--green-dark);
-      border-radius: 30px;
-      padding: 2.5rem;
-      color: var(--bg);
-    }
-    .hero-aside-num {
-      font-family: var(--display);
-      font-weight: 900;
-      font-size: 4rem;
-      letter-spacing: -0.03em;
-      line-height: 0.85;
-      color: var(--green);
-    }
-    .hero-aside-num em { font-style: normal; font-size: 2.5rem; }
-    .hero-aside p { color: rgba(247,248,244,0.7); margin-top: 0.75rem; font-size: 0.95rem; }
-    .hero-aside-list { list-style: none; padding: 0; margin-top: 1.75rem; display: flex; flex-direction: column; gap: 0.9rem; }
-    .hero-aside-list li { font-size: 0.95rem; color: rgba(247,248,244,0.85); display: flex; gap: 0.7rem; align-items: flex-start; }
-    .hero-aside-list li::before { content: '→'; color: var(--green); font-weight: 700; flex-shrink: 0; }
-
-    /* ---------- Journey ---------- */
-    #journey { background: var(--surface); }
-    .journey-grid { display: grid; gap: 1.5rem; }
-    @media (min-width: 860px) { .journey-grid { grid-template-columns: 1fr 1fr 1fr; } }
-    .journey-card {
-      border: 1px solid var(--border);
-      border-radius: 30px;
-      padding: 2.25rem;
-      background: var(--bg);
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .journey-num {
-      font-family: var(--display);
-      font-weight: 900;
-      font-size: 2.75rem;
-      line-height: 0.85;
-      color: var(--green-dark);
-      letter-spacing: -0.02em;
-    }
-    .journey-card h3 { font-size: 1.2rem; color: var(--ink); margin-top: 0.25rem; }
-    .journey-card p { font-size: 0.95rem; color: var(--ink-soft); }
-    .journey-connector {
-      display: none;
-      align-self: center;
-      color: var(--ink-dim);
-      font-size: 1.5rem;
-    }
-    @media (min-width: 860px) { .journey-connector { display: block; } }
-
-    /* ---------- Audits ---------- */
-    .audit-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
-    @media (min-width: 860px) { .audit-grid { grid-template-columns: 1fr 1fr; } }
-    .audit-card {
-      background: var(--surface);
-      border-radius: 30px;
-      padding: 2.5rem;
-      box-shadow: var(--ring);
-      border: 2px solid var(--border);
-      display: flex; flex-direction: column; gap: 1.75rem;
-    }
-    .audit-card--dark { background: var(--green-dark); border-color: var(--green-dark); }
-    .audit-card--dark h3 { color: var(--bg); }
-    .audit-tier {
-      font-family: var(--mono); font-size: 0.72rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-dim);
-    }
-    .audit-card--dark .audit-tier { color: rgba(247,248,244,0.5); }
-    .audit-price {
-      font-family: var(--display); font-weight: 900;
-      font-size: 2.5rem; letter-spacing: -0.03em;
-      color: var(--green-dark); line-height: 1;
-    }
-    .audit-card--dark .audit-price { color: var(--green); }
-    .audit-price span { font-family: var(--body); font-size: 1rem; font-weight: 500; color: var(--ink-dim); }
-    .audit-card--dark .audit-price span { color: rgba(247,248,244,0.5); }
-    .audit-deliverable-label {
-      font-family: var(--mono); font-size: 0.7rem;
-      text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-dim);
-    }
-    .audit-card--dark .audit-deliverable-label { color: rgba(247,248,244,0.4); }
-    .audit-deliverables { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
-    .audit-deliverables li { font-size: 0.95rem; color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
-    .audit-card--dark .audit-deliverables li { color: rgba(247,248,244,0.8); }
-    .audit-deliverables li::before { content: '✓'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
-    .audit-card--dark .audit-deliverables li::before { color: var(--green); }
-    .audit-meta {
-      font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em;
-      color: var(--ink-dim); text-transform: uppercase;
-      border-top: 1px solid var(--border); padding-top: 1rem; margin-top: auto;
-    }
-    .audit-card--dark .audit-meta { color: rgba(247,248,244,0.4); border-color: rgba(247,248,244,0.1); }
-    .audit-credit {
-      margin-top: 1.5rem;
-      background: var(--mint);
-      border-radius: 20px;
-      padding: 1.5rem 2rem;
-      display: flex; gap: 1.25rem; align-items: flex-start;
-      font-size: 0.95rem; color: var(--green-dark);
-    }
-    .audit-credit-icon { font-size: 1.4rem; flex-shrink: 0; font-weight: 900; }
-    .audit-credit strong { font-weight: 700; }
-
-    /* ---------- Projects ---------- */
-    #projects { background: var(--surface); }
-    .project-card {
-      background: var(--bg);
-      border: 2px solid var(--border);
-      border-radius: 30px;
-      padding: 2.5rem;
-      display: grid;
-      gap: 2rem;
-    }
-    @media (min-width: 860px) {
-      .project-card { grid-template-columns: 1fr 1fr; align-items: start; }
-    }
-    .project-card-left { display: flex; flex-direction: column; gap: 1.25rem; }
-    .project-badge {
-      display: inline-block;
-      font-family: var(--mono); font-size: 0.72rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.14em;
-      color: var(--green-dark);
-      background: var(--mint);
-      padding: 0.35rem 0.8rem;
-      border-radius: 9999px;
-    }
-    .project-card h3 { font-size: 1.6rem; font-family: var(--display); font-weight: 900; letter-spacing: -0.02em; color: var(--ink); line-height: 0.95; }
-    .project-card p { font-size: 0.98rem; color: var(--ink-soft); line-height: 1.6; }
-    .project-card-right { display: flex; flex-direction: column; gap: 1rem; }
-    .project-deliverables { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.6rem; }
-    .project-deliverables li { font-size: 0.95rem; color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
-    .project-deliverables li::before { content: '✓'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
-    .project-meta {
-      font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em;
-      color: var(--ink-dim); text-transform: uppercase;
-      border-top: 1px solid var(--border); padding-top: 1rem;
-    }
-    .bigger-callout {
-      margin-top: 1.5rem;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 1.5rem 2rem;
-      font-size: 0.95rem;
-      color: var(--ink-soft);
-      display: flex;
-      gap: 1rem;
-      align-items: flex-start;
-    }
-    .bigger-callout strong { color: var(--ink); }
-
-    /* ---------- Retainer ---------- */
-    #retainer { background: var(--green-dark); }
-    #retainer .eyebrow { background: rgba(159,232,112,0.15); color: var(--green); }
-    #retainer .eyebrow::before { background: var(--green); }
-    #retainer h2 { color: var(--bg); }
-    #retainer .alt-head { color: rgba(247,248,244,0.7); }
-    .retainer-tiers { display: grid; gap: 1rem; margin-top: 2.5rem; }
-    @media (min-width: 640px) { .retainer-tiers { grid-template-columns: 1fr 1fr 1fr; } }
-    .retainer-tier {
-      border: 1px solid rgba(247,248,244,0.12);
-      border-radius: 20px;
-      padding: 1.75rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-    }
-    .retainer-tier-name {
-      font-family: var(--mono); font-size: 0.72rem; font-weight: 500;
-      text-transform: uppercase; letter-spacing: 0.14em;
-      color: var(--green);
-    }
-    .retainer-tier h3 { color: var(--bg); font-size: 1.1rem; font-weight: 700; }
-    .retainer-tier p { color: rgba(247,248,244,0.65); font-size: 0.9rem; }
-
-    /* ---------- CTA ---------- */
-    #cta { padding: 7rem 0; }
-    #cta .eyebrow { background: rgba(22,51,0,0.08); color: var(--green-dark); }
-    #cta .eyebrow::before { background: var(--green-dark); }
-    #cta h2 { margin-top: 1.25rem; font-size: clamp(2.8rem, 5.5vw, 5rem); }
-    #cta .alt-head { margin-top: 1rem; }
-    .cta-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
-
-    /* ---------- Footer ---------- */
-    footer {
-      padding: 3rem 1.75rem 2.5rem;
-      border-top: 1px solid var(--border);
-      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;
-      font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft);
-    }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
     footer .logo { font-size: 1.1rem; }
-    .footer-legal { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
-    .footer-legal a { color: var(--ink-soft); text-decoration: none; }
-    .footer-legal a:hover { color: var(--ink); }
-
-    /* ---------- Modal ---------- */
-    .modal {
-      position: fixed; inset: 0; z-index: 1000;
-      display: flex; align-items: center; justify-content: center;
-      padding: 1rem;
-    }
-    .modal[hidden] { display: none; }
-    .modal-backdrop {
-      position: absolute; inset: 0;
-      background: rgba(14,15,12,0.72);
-      backdrop-filter: blur(6px);
-      animation: modalFade 0.2s ease;
-    }
-    .modal-panel {
-      position: relative;
-      background: var(--bg);
-      color: var(--ink);
-      border-radius: 30px;
-      max-width: 960px;
-      width: 100%;
-      max-height: 92vh;
-      overflow: auto;
-      padding: 2rem 1.75rem;
-      box-shadow: 0 30px 80px -20px rgba(0,0,0,0.5);
-      animation: modalPop 0.25s ease;
-    }
-    .modal-close {
-      position: absolute; top: 0.9rem; right: 0.9rem;
-      width: 2.4rem; height: 2.4rem;
-      border: 0; border-radius: 9999px;
-      background: rgba(14,15,12,0.08);
-      color: var(--ink);
-      font-size: 1.4rem; line-height: 1;
-      cursor: pointer;
-      display: grid; place-items: center;
-    }
-    .modal-close:hover { background: rgba(14,15,12,0.14); }
-    .modal-head { margin-bottom: 1.25rem; padding-right: 2.5rem; }
-    .modal-head h2 { font-family: var(--display); font-weight: 900; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; line-height: 0.95; }
-    .modal-head p { color: var(--ink-soft); font-size: 0.98rem; margin-top: 0.6rem; }
-    .contact-form { display: grid; gap: 1rem; }
-    .contact-form label {
-      display: block;
-      font-family: var(--mono); font-size: 0.72rem;
-      text-transform: uppercase; letter-spacing: 0.14em;
-      color: var(--ink-soft);
-      margin-bottom: 0.4rem;
-    }
-    .contact-form input, .contact-form textarea {
-      width: 100%;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 0.95rem 1.1rem;
-      color: var(--ink);
-      font-family: var(--body);
-      font-size: 1rem;
-      font-weight: 500;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-    .contact-form input:focus, .contact-form textarea:focus {
-      outline: none;
-      border-color: var(--green);
-      box-shadow: 0 0 0 3px rgba(159,232,112,0.25);
-    }
-    .contact-form textarea { resize: vertical; min-height: 120px; }
-    .contact-form .form-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 0.5rem; }
-    .modal-open { overflow: hidden; }
-    .success-check { width: 64px; height: 64px; margin: 0 auto 1.25rem; display: block; }
-    .success-check circle { fill: none; stroke: var(--green); stroke-width: 2; }
-    .success-check polyline { fill: none; stroke: var(--green); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 56; stroke-dashoffset: 56; animation: checkDraw 0.5s ease 0.25s forwards; }
-    .success-state { text-align: center; padding: 2.5rem 0 1.5rem; animation: successFade 0.4s ease; }
-
-    @keyframes modalFade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes modalPop { from { opacity: 0; transform: translateY(12px) scale(0.98); } to { opacity: 1; transform: none; } }
-    @keyframes checkDraw { from { stroke-dashoffset: 56; } to { stroke-dashoffset: 0; } }
-    @keyframes successFade { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+    @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+    .svc h3 { margin-top: 0; }
+    .svc-price { font-family: var(--display); font-weight: 900; font-size: 1.6rem; color: var(--green-dark); margin: .25rem 0 .6rem; }
+    .svc a { display: inline-block; margin-top: .9rem; font-weight: 600; }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "OfferCatalog",
+  "@id": "https://ailabs.co.nz/services#catalogue",
+  "name": "AiLabs services",
+  "url": "https://ailabs.co.nz/services",
+  "itemListElement": [
+    {
+      "@type": "Offer",
+      "name": "Website Refresh, up to five pages",
+      "price": "890",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/website-refresh.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Hosting set-up, one-off",
+      "price": "190",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/simple-hosting.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Care add-on, monthly",
+      "price": "39",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/simple-hosting.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Security Basics Check, one domain",
+      "price": "290",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/security-basics-check.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "AI Readiness Check",
+      "price": "490",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/ai-readiness-check.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "AI Tools Security Check, up to three tools",
+      "price": "390",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/ai-tools-security-check.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "App Connection, one automation",
+      "price": "690",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/app-connection.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Tender Answer Library",
+      "price": "1950",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/tender-answer-library.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Written Procedures",
+      "price": "1200",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/written-procedures.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Staff AI Rules Pack",
+      "price": "690",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/staff-ai-rules-pack.html"
+    },
+    {
+      "@type": "Offer",
+      "name": "Free sample tender answers",
+      "price": "0",
+      "priceCurrency": "NZD",
+      "url": "https://ailabs.co.nz/free-sample-tender-answers.html"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
-
+<a class="skip" href="#main">Skip to content</a>
 <nav class="top" aria-label="Main">
   <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
   <div class="nav-links">
-    <a href="/services">Services</a>
-    <a href="/tender-answer-library.html">Tender Answer Library</a>
-    <a href="/written-procedures.html">Written Procedures</a>
-    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
-    <a href="/free-sample-tender-answers.html">Free samples</a>
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
   </div>
-  <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
 </nav>
-
+<main id="main">
 <section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">All services</span>
+    <h1 class="display">Practical fixed-price help, done by email.</h1>
+    <p class="alt-head">Pick what you need. Each service has a stated scope and a fixed price you see before you commit. We will tell you plainly if it does not fit. At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</p>
+    <ul class="checks">
+      <li><span>Fixed prices, quoted in writing before you commit. One-off, except the optional hosting care add-on. For businesses.</span></li>
+      <li><span>Everything by email and shared documents. No calls or meetings needed.</span></li>
+      <li><span>AI agents draft the work; the owner reviews it and delivers it.</span></li>
+      <li><span>New services: no case studies or testimonials yet, and we say so.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="websites">
   <div class="wrap">
-    <div class="hero-inner">
-      <div class="reveal">
-        <span class="eyebrow hero-label">AiLabs Services</span>
-        <h1 class="display hero-head">Three offers.<br>One free sample.</h1>
-        <p class="hero-sub">Written work your business keeps and reuses, for a fixed one-off price. Everything is done by email and shared documents, so no calls or meetings are needed.</p>
-        <div class="hero-ctas">
-          <button type="button" class="btn btn-primary" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
-          <a href="#offers" class="btn btn-secondary">See the offers</a>
-        </div>
+    <span class="eyebrow">Websites</span>
+    <h2 class="display">A current-looking site and low-cost hosting in your name.</h2>
+    <div class="svc-grid">
+      <div class="card svc">
+        <h3>Website Refresh</h3>
+        <div class="svc-price">NZ$890</div>
+        <p class="note">If your site looks dated or is awkward on a phone, we rebuild it as a simple, modern site using the words and photos you already have.</p>
+        <a href="/website-refresh.html">See what is included &rarr;</a>
       </div>
-      <div class="hero-aside reveal">
-        <div class="hero-aside-num">Drafts<em> you check</em></div>
-        <p>Everything we deliver is a draft. You check it before you use it.</p>
-        <ul class="hero-aside-list">
-          <li>Fixed price, one-off, quoted in writing first</li>
-          <li>Christchurch-based, direct access</li>
-          <li>New offers: no case studies yet, and we say so</li>
-        </ul>
+      <div class="card svc">
+        <h3>Simple Hosting</h3>
+        <div class="svc-price">NZ$190 one-off</div>
+        <p class="note">Many simple business websites can run on low-cost hosting plans. Optional, separate care add-on: NZ$39 a month, 30 days' notice either way, small number only.</p>
+        <a href="/simple-hosting.html">See what is included &rarr;</a>
       </div>
     </div>
   </div>
 </section>
-
-<section id="offers">
+<section id="security">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">What we offer</span>
-      <h2 class="display">Three paid offers,<br>stated plainly.</h2>
-      <p class="alt-head">We will tell you plainly if it does not fit your business. Work is done by email and shared documents, so nothing needs to be scheduled. At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</p>
-    </div>
-    <div class="audit-grid" style="grid-template-columns:1fr;">
-
-      <div class="audit-card audit-card--dark reveal">
-        <div class="audit-tier">Main offer · one-off</div>
-        <div class="audit-card-body">
-          <h3>Tender Answer Library</h3>
-          <div class="audit-price">NZ$1,950</div>
-          <p class="audit-desc" style="color:rgba(247,248,244,0.7);font-size:0.95rem;">Reusable draft answers to common tender and supplier-form questions, built from your own past tenders and documents.</p>
-          <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
-          <ul class="audit-deliverables">
-            <li>Up to 40 draft answers, each showing its source document</li>
-            <li>A gap list of questions your documents don't yet answer</li>
-            <li>A bid/no-bid checklist, a requirements-matrix template and a short how-to</li>
-            <li>One round of changes by email</li>
-          </ul>
-          <div class="audit-meta">Drafts you check before use. No promise of results.</div>
-        </div>
-        <a href="/tender-answer-library.html" class="btn" style="background:var(--green);color:var(--green-dark);">See the Tender Answer Library <span class="arrow">-></span></a>
+    <span class="eyebrow">Security &amp; readiness</span>
+    <h2 class="display">Plain written checks of your public settings and your use of AI tools.</h2>
+    <div class="svc-grid">
+      <div class="card svc">
+        <h3>Security Basics Check</h3>
+        <div class="svc-price">NZ$290</div>
+        <p class="note">We look only at what your site and domain show the public, and only for a domain you own or control and confirm in writing.</p>
+        <a href="/security-basics-check.html">See what is included &rarr;</a>
       </div>
-
-      <div class="audit-card reveal">
-        <div class="audit-tier">One-off</div>
-        <div class="audit-card-body">
-          <h3>Written Procedures</h3>
-          <div class="audit-price">NZ$1,200</div>
-          <p class="audit-desc" style="font-size:0.95rem;">Five step-by-step written procedures, built from your voice notes, written notes or screen recordings.</p>
-          <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
-          <ul class="audit-deliverables">
-            <li>Five procedures in Word and PDF</li>
-            <li>Unclear steps marked for you to confirm</li>
-            <li>One indexed handbook file</li>
-            <li>One round of changes by comment</li>
-          </ul>
-          <div class="audit-meta">For five procedures. Drafts you check before staff use them.</div>
-        </div>
-        <a href="/written-procedures.html" class="btn" style="background:var(--green);color:var(--green-dark);">See Written Procedures <span class="arrow">-></span></a>
+      <div class="card svc">
+        <h3>AI Readiness Check</h3>
+        <div class="svc-price">NZ$490</div>
+        <p class="note">You fill in a written form about how your business runs.</p>
+        <a href="/ai-readiness-check.html">See what is included &rarr;</a>
       </div>
-
-      <div class="audit-card reveal">
-        <div class="audit-tier">One-off</div>
-        <div class="audit-card-body">
-          <h3>Staff AI Rules Pack</h3>
-          <div class="audit-price">NZ$690</div>
-          <p class="audit-desc" style="font-size:0.95rem;">Plain written rules for how staff use AI tools, tailored to the tools you use. Needs none of your business data.</p>
-          <div class="audit-deliverable-label" style="margin-top:0.5rem;">What you get</div>
-          <ul class="audit-deliverables">
-            <li>A two-page AI-use policy template</li>
-            <li>A one-page staff card on what never goes into an AI tool</li>
-            <li>A register of your AI tools with settings to check</li>
-            <li>One round of changes by email</li>
-          </ul>
-          <div class="audit-meta">A plain-English template, not legal advice.</div>
-        </div>
-        <a href="/staff-ai-rules-pack.html" class="btn" style="background:var(--green);color:var(--green-dark);">See the Staff AI Rules Pack <span class="arrow">-></span></a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<section id="free-check">
-  <div class="wrap">
-    <div class="project-card reveal">
-      <div class="project-card-left">
-        <span class="project-badge">Free</span>
-        <h3>Three sample tender answers</h3>
-        <p>Send us your website address and we draft three answers to common tender and supplier-form questions, using only what is public on your website. We take a limited number each month and may decline any request. No obligation.</p>
-        <a href="/free-sample-tender-answers.html" class="btn btn-primary" style="align-self:flex-start;margin-top:0.75rem;">How to ask for them <span class="arrow">-></span></a>
-      </div>
-      <div class="project-card-right">
-        <div class="audit-deliverable-label">What it is not</div>
-        <ul class="project-deliverables">
-          <li>A promise of results of any kind</li>
-          <li>Finished answers: they are drafts you check</li>
-          <li>Legal advice</li>
-        </ul>
+      <div class="card svc">
+        <h3>AI Tools Security Check</h3>
+        <div class="svc-price">NZ$390</div>
+        <p class="note">AI tools have settings for whether your chats are kept, who can see shared work and which apps are connected.</p>
+        <a href="/ai-tools-security-check.html">See what is included &rarr;</a>
       </div>
     </div>
   </div>
 </section>
-
-<section id="cta">
+<section id="automations">
   <div class="wrap">
-    <span class="eyebrow">Get started</span>
-    <h2 class="display">Not sure<br>which fits?</h2>
-    <p class="alt-head">Tell us which offer interests you and we'll say plainly whether it fits. Or email <a href="mailto:hello@ailabs.co.nz" style="color:inherit;">hello@ailabs.co.nz</a>. No pitch, no obligation.</p>
-    <div class="cta-actions">
-      <button type="button" class="btn btn-dark" data-open-modal="book">Get in touch <span class="arrow">-></span></button>
-      <a href="/" class="btn btn-secondary">Back to main site</a>
+    <span class="eyebrow">Automations</span>
+    <h2 class="display">One connection between apps you already use, set up in your accounts.</h2>
+    <div class="svc-grid">
+      <div class="card svc">
+        <h3>App Connection</h3>
+        <div class="svc-price">NZ$690</div>
+        <p class="note">If someone in your business copies the same details from one app to another every day, that step can often be automated with a standard tool.</p>
+        <a href="/app-connection.html">See what is included &rarr;</a>
+      </div>
     </div>
   </div>
 </section>
-
+<section id="documents">
+  <div class="wrap">
+    <span class="eyebrow">Documents</span>
+    <h2 class="display">Written work your business keeps and reuses.</h2>
+    <div class="svc-grid">
+      <div class="card svc">
+        <h3>Tender Answer Library</h3>
+        <div class="svc-price">NZ$1,950</div>
+        <p class="note">Reusable draft answers to common tender and supplier-form questions, built from your past tenders.</p>
+        <a href="/tender-answer-library.html">See what is included &rarr;</a>
+      </div>
+      <div class="card svc">
+        <h3>Written Procedures</h3>
+        <div class="svc-price">NZ$1,200 for five</div>
+        <p class="note">Five step-by-step procedures from your voice notes, written notes or screen recordings.</p>
+        <a href="/written-procedures.html">See what is included &rarr;</a>
+      </div>
+      <div class="card svc">
+        <h3>Staff AI Rules Pack</h3>
+        <div class="svc-price">NZ$690</div>
+        <p class="note">Plain written rules for how staff use AI tools. A template, not legal advice.</p>
+        <a href="/staff-ai-rules-pack.html">See what is included &rarr;</a>
+      </div>
+      <div class="card svc">
+        <h3>Free sample tender answers</h3>
+        <div class="svc-price">Free</div>
+        <p class="note">Three draft answers from your public website. Limited each month; we may decline requests.</p>
+        <a href="/free-sample-tender-answers.html">See what is included &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Not sure which fits?</h2>
+    <p class="alt-head">Email us a line about your business and what you need. We reply in writing with a plain yes or no.</p>
+    <div class="cta-row"><a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Which%20service%20fits%3F">Email hello@ailabs.co.nz</a></div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+</main>
 <footer>
-  <a href="/" class="logo">AiLabs<span class="logo-dot"></span></a>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
   <nav class="footer-legal" aria-label="Legal">
-    <a href="/tender-answer-library.html">Tender Answer Library</a>
-    <a href="/written-procedures.html">Written Procedures</a>
-    <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>
-    <a href="/free-sample-tender-answers.html">Free samples</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="data-deletion.html">Data deletion</a>
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
   </nav>
-  <p>© 2026 AiLabs · New Zealand · <a href="mailto:hello@ailabs.co.nz" style="color:inherit">hello@ailabs.co.nz</a></p>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
 </footer>
-
-<div id="bookModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
-  <div class="modal-backdrop" data-modal-close></div>
-  <div class="modal-panel">
-    <button type="button" class="modal-close" data-modal-close aria-label="Close">×</button>
-    <div class="modal-head">
-      <h2 id="bookModalTitle">Get in touch</h2>
-      <p id="bookModalSubtitle">Tell us what you need and we'll reply by email. No pitch, no pressure.</p>
-    </div>
-    <form class="contact-form" id="contactForm">
-      <input id="contactHoneypot" name="website2" tabindex="-1" autocomplete="off"
-             style="position:absolute;left:-9999px;height:0;width:0;opacity:0;" aria-hidden="true" />
-      <div>
-        <label for="contactName">Your name</label>
-        <input id="contactName" type="text" placeholder="e.g. Sarah" autocomplete="name" required maxlength="100" />
-      </div>
-      <div>
-        <label for="contactEmail">Email</label>
-        <input id="contactEmail" type="email" placeholder="e.g. sarah@example.co.nz" autocomplete="email" required maxlength="254" />
-      </div>
-      <div>
-        <label for="contactWebsite">Company website</label>
-        <input id="contactWebsite" type="url" placeholder="e.g. https://example.co.nz" autocomplete="url" required maxlength="500" />
-      </div>
-      <div>
-        <label for="contactCostSavings">What would you like help with? (optional)</label>
-        <textarea id="contactCostSavings" placeholder="e.g. tender answers, written procedures, AI rules for staff..." maxlength="2000"></textarea>
-      </div>
-      <div class="cf-turnstile" data-sitekey="0x4AAAAAADELfsxMfg5_wYaR" data-theme="light"></div>
-      <div class="form-actions">
-        <button type="button" class="btn btn-primary" id="contactSend">Send message <span class="arrow">-></span></button>
-      </div>
-    </form>
-  </div>
-</div>
-
-<script>
-(function () {
-  const modal = document.getElementById('bookModal');
-  let lastTrigger = null;
-
-  function openModal(trigger) {
-    lastTrigger = trigger || null;
-    modal.hidden = false;
-    document.body.classList.add('modal-open');
-    setTimeout(() => document.getElementById('contactName').focus(), 0);
-  }
-
-  const WEBHOOK_URL = 'https://n8n.tovizi.com/webhook/ailabs-contact';
-  const sendBtn = document.getElementById('contactSend');
-  let lastSent = 0;
-
-  sendBtn.addEventListener('click', async () => {
-    const name = (document.getElementById('contactName').value || '').trim();
-    const email = (document.getElementById('contactEmail').value || '').trim();
-    const website = (document.getElementById('contactWebsite').value || '').trim();
-    const costSavings = (document.getElementById('contactCostSavings').value || '').trim();
-    const cfToken = (document.querySelector('[name="cf-turnstile-response"]')?.value || '').trim();
-
-    if (document.getElementById('contactHoneypot').value) return;
-
-    if (!cfToken) {
-      const existing = document.getElementById('contactForm').querySelector('.form-error');
-      if (existing) existing.remove();
-      const errEl = document.createElement('p');
-      errEl.className = 'form-error';
-      errEl.style.cssText = 'color:#c0392b;font-size:0.9rem;margin-top:0.5rem;';
-      errEl.textContent = 'Please complete the security check before sending.';
-      sendBtn.parentElement.after(errEl);
-      return;
-    }
-
-    if (Date.now() - lastSent < 30_000) return;
-
-    if (!name || !email || !website) {
-      document.getElementById('contactForm').querySelectorAll('input').forEach(el => el.reportValidity());
-      return;
-    }
-
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      document.getElementById('contactEmail').setCustomValidity('Please enter a valid email address.');
-      document.getElementById('contactEmail').reportValidity();
-      document.getElementById('contactEmail').setCustomValidity('');
-      return;
-    }
-
-    let websiteUrl = website;
-    if (!/^https?:\/\//i.test(websiteUrl)) websiteUrl = 'https://' + websiteUrl;
-
-    let websiteOk = false;
-    try { websiteOk = ['http:', 'https:'].includes(new URL(websiteUrl).protocol); } catch {}
-    if (!websiteOk) {
-      document.getElementById('contactWebsite').setCustomValidity('Please enter a valid website URL.');
-      document.getElementById('contactWebsite').reportValidity();
-      document.getElementById('contactWebsite').setCustomValidity('');
-      return;
-    }
-
-    sendBtn.disabled = true;
-    sendBtn.innerHTML = 'Sending…';
-
-    try {
-      const res = await fetch(WEBHOOK_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, email, website: websiteUrl, costSavings, cfToken }),
-      });
-      if (!res.ok) throw new Error('Server error');
-
-      lastSent = Date.now();
-      document.getElementById('bookModalTitle').hidden = true;
-      document.getElementById('bookModalSubtitle').hidden = true;
-      document.getElementById('contactForm').innerHTML =
-        '<div class="success-state">' +
-        '<svg class="success-check" viewBox="0 0 64 64" aria-hidden="true">' +
-        '<circle cx="32" cy="32" r="30"/>' +
-        '<polyline points="20,34 28,42 44,24"/>' +
-        '</svg>' +
-        '<h3 style="font-family:var(--display);font-weight:900;font-size:1.6rem;margin-bottom:0.5rem;">Detected incoming message. Beep boop beep. Notifying the human.</h3>' +
-        '<p style="color:var(--ink-soft);">We\'ll reply by email.</p>' +
-        '</div>';
-    } catch (err) {
-      sendBtn.disabled = false;
-      sendBtn.innerHTML = 'Send message <span class="arrow">→</span>';
-      const existing = document.getElementById('contactForm').querySelector('.form-error');
-      if (existing) existing.remove();
-      const errEl = document.createElement('p');
-      errEl.className = 'form-error';
-      errEl.style.cssText = 'color:#c0392b;font-size:0.9rem;margin-top:0.5rem;';
-      errEl.textContent = 'Something went wrong. Please try again or email hello@ailabs.co.nz directly.';
-      sendBtn.parentElement.after(errEl);
-    }
-  });
-
-  function closeModal() {
-    modal.hidden = true;
-    document.body.classList.remove('modal-open');
-    if (lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
-  }
-
-  document.addEventListener('click', (e) => {
-    const opener = e.target.closest('[data-open-modal="book"]');
-    if (opener) { e.preventDefault(); openModal(opener); return; }
-    if (e.target.closest('[data-modal-close]')) { closeModal(); }
-  });
-
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !modal.hidden) closeModal();
-    if (e.key === 'Tab' && !modal.hidden) {
-      const focusables = modal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])');
-      if (!focusables.length) return;
-      const first = focusables[0];
-      const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
-
-  document.getElementById('contactForm').addEventListener('submit', e => e.preventDefault());
-
-  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.documentElement.classList.add('js-reveal');
-    const reveals = document.querySelectorAll('.reveal');
-    const show = (el, i = 0) => setTimeout(() => el.classList.add('visible'), i * 60);
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((entry, i) => {
-        if (entry.isIntersecting) { show(entry.target, i); io.unobserve(entry.target); }
-      });
-    }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
-    reveals.forEach(el => io.observe(el));
-    setTimeout(() => reveals.forEach(el => el.classList.add('visible')), 2500);
-  }
-}());
-</script>
-
 </body>
 </html>

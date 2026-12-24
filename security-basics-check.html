@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Security Basics Check: a passive check of your own website and email settings | AiLabs</title>
+  <meta name="description" content="A plain-English written check of the security basics anyone can see on your own website and email setup, with fixes your web person can action. Passive, consent-only. NZ$290." />
+  <link rel="canonical" href="https://ailabs.co.nz/security-basics-check.html" />
+  <meta property="og:title" content="Security Basics Check: a passive check of your own website and email settings | AiLabs" />
+  <meta property="og:description" content="A plain-English written check of the security basics anyone can see on your own website and email setup, with fixes your web person can action. Passive, consent-only. NZ$290." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/security-basics-check.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+    @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+    .svc h3 { margin-top: 0; }
+    .svc-price { font-family: var(--display); font-weight: 900; font-size: 1.6rem; color: var(--green-dark); margin: .25rem 0 .6rem; }
+    .svc a { display: inline-block; margin-top: .9rem; font-weight: 600; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/security-basics-check.html#service",
+  "name": "Security Basics Check",
+  "description": "A point-in-time, passive review of the publicly visible security settings of a website and email domain that the requester owns or controls, written up in plain English with suggested fixes. Not a penetration test, audit or certification.",
+  "url": "https://ailabs.co.nz/security-basics-check.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": {
+    "@type": "Offer",
+    "name": "Security Basics Check, one domain",
+    "price": "290",
+    "priceCurrency": "NZD",
+    "url": "https://ailabs.co.nz/security-basics-check.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can you check a competitor's or a supplier's website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We only check a domain the person asking owns or controls, and confirms in writing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you try to break in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We only look at what the site shows the public. No logins, form tests, file guessing or port scans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this mean our site is safe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a point-in-time look at public settings, not an assurance. Some problems cannot be seen from outside."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you fix what you find?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually your host or web person can. We say who usually fixes each item. Fixes are not included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to meet or call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new service and we would rather say so than invent proof."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Security & readiness</span>
+    <h1 class="display">A plain-English check of the security basics on your own website and email.</h1>
+    <p class="alt-head">We look only at what your site and domain show the public, and only for a domain you own or control and confirm in writing. Then we write up what we saw, why it matters and who usually fixes it.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Security%20Basics%20Check&amp;body=I%20confirm%20I%20own%20or%20control%20the%20domain%20%5Bdomain%5D%20and%20authorise%20a%20passive%2C%20public-information-only%20review%20of%20it.%0D%0A%0D%0ADomain%3A%20%0D%0AFull%20name%3A%20%0D%0ARole%3A%20%0D%0ABusiness%3A%20">Ask about Security Basics Check</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$290</div>
+      <p class="note">One-off, for one domain you own or control. For businesses.</p>
+      <p class="note">Fixed price, quoted in writing before you commit. Scope is confirmed in writing before you pay.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span>A <strong>written report</strong> on one domain: what we saw, why it matters in plain English, and the usual fix.</span></li>
+      <li><span>Who usually makes each fix (your host, web person or email provider), so you can forward it.</span></li>
+      <li><span>A short checklist your web person can work through.</span></li>
+      <li><span>A list of what we <strong>could not check</strong>, and pointers to free tools so you can re-check later.</span></li>
+      <li><span>One round of written questions answered by email.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>The domain, your name, your business and your role.</span></li>
+      <li><span>A <strong>written confirmation</strong> that you own or control the domain and authorise a passive check of it.</span></li>
+      <li><span><strong>Proof of control:</strong> a short DNS TXT record we give you, added to the domain (or an equivalent file we specify on the site). We start the check only after we see it. An email from the domain is not proof, and a free-mail domain such as gmail.com cannot be checked.</span></li>
+      <li><span>Answers to a short form about logins, backups and who updates the site.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us</strong> the domain and the confirmation wording from the button on this page. We reply in writing with a plain yes or no on fit.</li>
+      <li><strong>You confirm in writing</strong> that you own or control the domain, and prove it by adding the TXT record we give you. The check starts only after we see it.</li>
+      <li><strong>A written quote</strong> and <strong>a signed agreement</strong> before any work starts.</li>
+      <li><strong>We run the passive checks</strong> and draft the report. A person at AiLabs checks every finding against what was seen.</li>
+      <li><strong>Delivery by email</strong> or a shared folder, then one round of written questions.</li>
+    </ol>
+  </div>
+</section>
+<section id="passive">
+  <div class="wrap narrow">
+    <h2 class="display">Passive and consent-only</h2>
+    <ul class="checks">
+      <li><span>We check <strong>only a domain you own or control</strong>, and only after you confirm that in writing.</span></li>
+      <li><span>We look only at what any visitor or public lookup can see: web page headers, the HTTPS certificate, and public DNS and email records.</span></li>
+      <li><span>We do not try to log in, test forms, guess files or pages, scan ports, or send attack traffic.</span></li>
+      <li><span>We never check a website for anyone other than its owner, and we never check sites to find new customers.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="free">
+  <div class="wrap narrow">
+    <h2 class="display">Free tools you can use first</h2>
+    <ul class="checks">
+      <li><span>The NCSC's Own Your Online site has free security guidance and a self-assessment for businesses.</span></li>
+      <li><span>Free scanners such as Mozilla's HTTP Observatory and SSL Labs grade web settings. They may be enough for you.</span></li>
+      <li><span>This check adds a plain-English write-up, the email settings and a fix list for your web person.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>A penetration test, vulnerability assessment, audit or certification.</span></li>
+      <li><span>An assurance that your website or email is safe. No finding does not mean no problem.</span></li>
+      <li><span>A check of payment pages, booking widgets or any system run by another company.</span></li>
+      <li><span>A fix. We tell you what to fix and who usually does it; you decide.</span></li>
+      <li><span>Ongoing monitoring. The report shows what we saw on the date and time it states.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>The report is point-in-time and covers only what is publicly visible.</span></li>
+      <li><span>This is a new service. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Can you check a competitor's or a supplier's website?</summary><p>No. We only check a domain the person asking owns or controls, and confirms in writing.</p></details>
+    <details><summary>Will you try to break in?</summary><p>No. We only look at what the site shows the public. No logins, form tests, file guessing or port scans.</p></details>
+    <details><summary>Does this mean our site is safe?</summary><p>No. It is a point-in-time look at public settings, not an assurance. Some problems cannot be seen from outside.</p></details>
+    <details><summary>Can you fix what you find?</summary><p>Usually your host or web person can. We say who usually fixes each item. Fixes are not included.</p></details>
+    <details><summary>Do we need to meet or call?</summary><p>No. Everything is by email and shared documents.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new service and we would rather say so than invent proof.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us from an address on your own domain and we will reply with a plain yes or no on whether this fits.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Security%20Basics%20Check&amp;body=I%20confirm%20I%20own%20or%20control%20the%20domain%20%5Bdomain%5D%20and%20authorise%20a%20passive%2C%20public-information-only%20review%20of%20it.%0D%0A%0D%0ADomain%3A%20%0D%0AFull%20name%3A%20%0D%0ARole%3A%20%0D%0ABusiness%3A%20">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other services: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>

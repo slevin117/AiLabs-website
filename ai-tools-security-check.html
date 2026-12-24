@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Tools Security Check: a written review of the settings in the AI tools you use | AiLabs</title>
+  <meta name="description" content="A written review of the data and sharing settings in the AI tools your business uses, from screenshots you send. No access to your accounts. NZ$390." />
+  <link rel="canonical" href="https://ailabs.co.nz/ai-tools-security-check.html" />
+  <meta property="og:title" content="AI Tools Security Check: a written review of the settings in the AI tools you use | AiLabs" />
+  <meta property="og:description" content="A written review of the data and sharing settings in the AI tools your business uses, from screenshots you send. No access to your accounts. NZ$390." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/ai-tools-security-check.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+    @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+    .svc h3 { margin-top: 0; }
+    .svc-price { font-family: var(--display); font-weight: 900; font-size: 1.6rem; color: var(--green-dark); margin: .25rem 0 .6rem; }
+    .svc a { display: inline-block; margin-top: .9rem; font-weight: 600; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/ai-tools-security-check.html#service",
+  "name": "AI Tools Security Check",
+  "description": "A written review, from a questionnaire and settings screenshots supplied by the client, of the data, sharing and access settings in the AI tools a small business uses, with plain-English suggested changes. No access to client accounts.",
+  "url": "https://ailabs.co.nz/ai-tools-security-check.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": {
+    "@type": "Offer",
+    "name": "AI Tools Security Check, up to three tools",
+    "price": "390",
+    "priceCurrency": "NZD",
+    "url": "https://ailabs.co.nz/ai-tools-security-check.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you log in to our accounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We work only from screenshots you send. We never ask for passwords."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which tools do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Common AI chat and writing tools, and AI features inside apps you already use. Tell us the list and we will say if it fits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this the same as the Staff AI Rules Pack?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. This reviews settings. The Rules Pack writes staff rules. They can be bought separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to meet or call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new service and we would rather say so than invent proof."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Security & readiness</span>
+    <h1 class="display">A written review of the settings in the AI tools your staff use.</h1>
+    <p class="alt-head">AI tools have settings for whether your chats are kept, who can see shared work and which apps are connected. You send us screenshots of those settings and we send back a plain-English list of what each one does and what you might change.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=AI%20Tools%20Security%20Check&amp;body=I%20confirm%20I%20own%20or%20control%20the%20domain%20%5Bdomain%5D%20and%20authorise%20a%20passive%2C%20public-information-only%20review%20of%20it.%0D%0A%0D%0ADomain%3A%20%0D%0AFull%20name%3A%20%0D%0ARole%3A%20%0D%0ABusiness%3A%20">Ask about AI Tools Security Check</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$390</div>
+      <p class="note">One-off, for up to three AI tools, for businesses. Extra tools are quoted before any work. No subscription.</p>
+      <p class="note">Fixed price, quoted in writing before you commit. Scope is confirmed in writing before you pay.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span>A <strong>written review of up to three AI tools</strong> your business uses. More tools are quoted in writing before work starts.</span></li>
+      <li><span>For each tool: the data, sharing and connected-app settings we saw, what each means, and what you might change.</span></li>
+      <li><span>Each point checked against the tool maker's own published help pages, with the date checked.</span></li>
+      <li><span>A short list of who in the business should make each change.</span></li>
+      <li><span>One round of written questions answered by email.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>A list of the AI tools in use, and which plan each is on.</span></li>
+      <li><span><strong>Screenshots of the settings pages</strong>, following our written guide. Please crop out names, emails and customer details. We delete them at an agreed date or on request.</span></li>
+      <li><span><strong>No account access.</strong> We never ask for passwords or logins.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us.</strong> We reply in writing with a plain yes or no on fit.</li>
+      <li><strong>A written quote</strong> and <strong>a signed agreement</strong> before any work starts.</li>
+      <li><strong>We send a screenshot guide.</strong> You send the screenshots.</li>
+      <li><strong>We draft the review.</strong> A person at AiLabs checks each point against the tool maker's own pages.</li>
+      <li><strong>Delivery by email</strong> or a shared folder, then one round of changes in writing.</li>
+    </ol>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>An assurance that your data is safe in any AI tool.</span></li>
+      <li><span>A review of your wider IT, network or devices.</span></li>
+      <li><span>Legal or privacy advice. For written staff rules, see the <a href="/staff-ai-rules-pack.html">Staff AI Rules Pack</a>.</span></li>
+      <li><span>A change to your settings. You decide and make the changes.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>It covers only the settings you send us. Tool makers change settings often; the review is dated and we don't promise updates.</span></li>
+      <li><span>This is a new service. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Do you log in to our accounts?</summary><p>No. We work only from screenshots you send. We never ask for passwords.</p></details>
+    <details><summary>Which tools do you cover?</summary><p>Common AI chat and writing tools, and AI features inside apps you already use. Tell us the list and we will say if it fits.</p></details>
+    <details><summary>Is this the same as the Staff AI Rules Pack?</summary><p>No. This reviews settings. The Rules Pack writes staff rules. They can be bought separately.</p></details>
+    <details><summary>Do we need to meet or call?</summary><p>No. Everything is by email and shared documents.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new service and we would rather say so than invent proof.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us the list of AI tools your business uses and we will reply with a plain yes or no on whether this fits.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=AI%20Tools%20Security%20Check&amp;body=I%20confirm%20I%20own%20or%20control%20the%20domain%20%5Bdomain%5D%20and%20authorise%20a%20passive%2C%20public-information-only%20review%20of%20it.%0D%0A%0D%0ADomain%3A%20%0D%0AFull%20name%3A%20%0D%0ARole%3A%20%0D%0ABusiness%3A%20">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other services: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>

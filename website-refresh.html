@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Refresh: a modern rebuild of your small business website | AiLabs</title>
+  <meta name="description" content="A modern, mobile-friendly rebuild of a small business website of up to five pages, from your existing content. Fixed price NZ$890." />
+  <link rel="canonical" href="https://ailabs.co.nz/website-refresh.html" />
+  <meta property="og:title" content="Website Refresh: a modern rebuild of your small business website | AiLabs" />
+  <meta property="og:description" content="A modern, mobile-friendly rebuild of a small business website of up to five pages, from your existing content. Fixed price NZ$890." />
+  <meta property="og:image" content="https://ailabs.co.nz/assets/og-image.png" />
+  <meta property="og:url" content="https://ailabs.co.nz/website-refresh.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AiLabs" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <style>
+    :root {
+      --ink: #0e0f0c; --ink-soft: #454745; --ink-dim: #868685; --bg: #f7f8f4; --surface: #ffffff;
+      --green: #9fe870; --green-dark: #163300; --green-hover: #cdffad; --mint: #e2f6d5; --light: #e8ebe6;
+      --border: rgba(14,15,12,0.12); --ring: 0 0 0 1px rgba(14,15,12,0.12);
+      --display: 'Archivo', 'Helvetica Neue', Arial, sans-serif;
+      --body: 'Inter', 'Helvetica', Arial, sans-serif;
+      --mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--ink); font-family: var(--body); font-weight: 500; font-size: 1.0625rem; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    ::selection { background: var(--green); color: var(--green-dark); }
+    a:focus-visible, .btn:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 3px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--bg); padding: .75rem 1rem; z-index: 200; }
+    .skip:focus { left: 0; }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 1.75rem; }
+    .narrow { max-width: 760px; }
+    section { padding: 5rem 0; position: relative; }
+    nav.top { position: sticky; top: 0; z-index: 100; display: flex; justify-content: space-between; align-items: center; padding: 1rem 1.75rem; background: rgba(247,248,244,0.97); backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--border); }
+    .logo { font-family: var(--display); font-weight: 900; font-size: 1.4rem; letter-spacing: -0.03em; line-height: 1; text-decoration: none; color: var(--ink); display: inline-flex; align-items: baseline; gap: 0.1rem; }
+    .logo-dot { width: 0.45rem; height: 0.45rem; background: var(--green); border-radius: 9999px; display: inline-block; }
+    nav.top { position: static; flex-wrap: wrap; row-gap: 0.5rem; } .nav-links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; width: 100%; order: 3; } .nav-links a { font-size: 0.85rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-size: 0.95rem; font-weight: 600; }
+    .nav-links a:hover { color: var(--green-dark); }
+    @media (min-width: 860px) { nav.top { position: sticky; flex-wrap: nowrap; } .nav-links { width: auto; order: 0; gap: 2rem; } .nav-links a { font-size: 0.95rem; } }
+    .btn { display: inline-flex; align-items: center; gap: 0.55rem; font-family: var(--body); font-weight: 600; font-size: 1rem; padding: 0.9rem 1.6rem; border-radius: 9999px; border: 0; text-decoration: none; cursor: pointer; transition: transform 0.18s ease, background 0.2s ease; }
+    .btn-primary { background: var(--green); color: var(--green-dark); }
+    .btn-primary:hover { transform: scale(1.05); background: var(--green-hover); }
+    .btn-secondary { background: rgba(22,51,0,0.08); color: var(--ink); }
+    .btn-secondary:hover { transform: scale(1.05); background: rgba(22,51,0,0.12); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.14em; color: var(--ink-soft); padding: 0.45rem 0.85rem; border-radius: 9999px; background: var(--mint); }
+    .eyebrow::before { content: ''; width: 0.45rem; height: 0.45rem; border-radius: 9999px; background: var(--green-dark); }
+    h1, h2, h3 { font-family: var(--display); color: var(--ink); }
+    h1.display { font-weight: 900; line-height: 0.95; letter-spacing: -0.02em; font-size: clamp(2.4rem, 7vw, 4.8rem); margin: 1.5rem 0; }
+    h2.display { font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-size: clamp(1.9rem, 4.5vw, 3rem); margin-bottom: 1.5rem; }
+    h3 { font-family: var(--body); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.01em; margin: 1.25rem 0 .4rem; }
+    .alt-head { font-weight: 600; font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.4; color: var(--ink-soft); max-width: 56ch; }
+    p + p, p + ul, ul + p { margin-top: 1rem; }
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: 30px; padding: 1.75rem; box-shadow: var(--ring); }
+    .price { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 6vw, 4rem); line-height: 1; color: var(--green-dark); }
+    .checks { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .checks li { color: var(--ink-soft); display: flex; gap: 0.6rem; align-items: flex-start; }
+    .checks li::before { content: '\2713'; font-weight: 700; color: var(--green-dark); flex-shrink: 0; }
+    .nots li::before { content: '\2715'; }
+    ol.steps { padding-left: 1.4rem; display: flex; flex-direction: column; gap: .75rem; color: var(--ink-soft); }
+    ol.steps strong { color: var(--ink); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
+    details { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+    summary { cursor: pointer; font-weight: 600; }
+    details p { color: var(--ink-soft); margin-top: .6rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); }
+    th { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-soft); }
+    .note { font-size: .92rem; color: var(--ink-soft); }
+    .mono { font-family: var(--mono); }
+    a { color: var(--green-dark); }
+    footer { padding: 3rem 1.75rem 2.5rem; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+    footer .logo { font-size: 1.1rem; }
+    .footer-legal { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-legal a { color: var(--ink-soft); text-decoration: none; font-family: var(--mono); font-size: 0.78rem; }
+    .footer-legal a:hover { color: var(--green-dark); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } .btn:hover { transform: none; } }
+    .svc-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; margin-top: 1rem; }
+    @media (min-width: 760px) { .svc-grid { grid-template-columns: 1fr 1fr; } }
+    .svc h3 { margin-top: 0; }
+    .svc-price { font-family: var(--display); font-weight: 900; font-size: 1.6rem; color: var(--green-dark); margin: .25rem 0 .6rem; }
+    .svc a { display: inline-block; margin-top: .9rem; font-weight: 600; }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "@id": "https://ailabs.co.nz/website-refresh.html#service",
+  "name": "Website Refresh",
+  "description": "A rebuild of an existing small business website of up to five pages as a simple, mobile-friendly static site, using the content already on the site. Handed over to a domain and hosting account in the client's name.",
+  "url": "https://ailabs.co.nz/website-refresh.html",
+  "provider": {
+    "@id": "https://ailabs.co.nz"
+  },
+  "areaServed": "New Zealand",
+  "offers": {
+    "@type": "Offer",
+    "name": "Website Refresh, up to five pages",
+    "price": "890",
+    "priceCurrency": "NZD",
+    "url": "https://ailabs.co.nz/website-refresh.html"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who owns the website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You own the domain and the hosting account. The site is published in your name."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you host it for us?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not as part of the NZ$890. We publish it to a hosting account in your name. If you need us to set that up too, Simple Hosting is NZ$190 extra (NZ$1,080 in total), plus any host plan fees."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the price fixed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. NZ$890 for up to five pages, quoted in writing before you commit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do we need to meet or call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Everything is by email and shared documents."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have case studies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not yet. This is a new service and we would rather say so than invent proof."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main">
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <div class="nav-links">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+  </div>
+  <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz">Email us</a>
+</nav>
+<main id="main">
+<section id="hero">
+  <div class="wrap narrow">
+    <span class="eyebrow">Websites</span>
+    <h1 class="display">Your existing website, rebuilt to look current and work on phones.</h1>
+    <p class="alt-head">If your site looks dated or is awkward on a phone, we rebuild it as a simple, modern site using the words and photos you already have. You own the domain and the hosting account. Everything is done by email and preview links.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Website%20Refresh">Ask about Website Refresh</a>
+      <a class="btn btn-secondary" href="#details">See the details</a>
+    </div>
+  </div>
+</section>
+<section id="price">
+  <div class="wrap narrow">
+    <div class="card">
+      <div class="price">NZ$890</div>
+      <p class="note">One-off, for an existing site of up to five pages, for businesses. No subscription.</p>
+      <p class="note">Hosting set-up is separate. Website Refresh plus Simple Hosting set-up is NZ$1,080 (NZ$890 + NZ$190), plus any host plan fees you pay the host.</p>
+      <p class="note">Fixed price, quoted in writing before you commit. Scope is confirmed in writing before you pay.</p>
+    </div>
+  </div>
+</section>
+<section id="details">
+  <div class="wrap narrow">
+    <h2 class="display">What you get</h2>
+    <ul class="checks">
+      <li><span>A rebuilt site of <strong>up to five pages</strong>, laid out to work on phones, tablets and computers.</span></li>
+      <li><span>Your existing text and photos, tidied for layout. Your old page addresses pointed to the new pages where the host supports it.</span></li>
+      <li><span>A <strong>preview link</strong> to check before anything goes live.</span></li>
+      <li><span>The site published to a hosting account <strong>in your name</strong>, or handed over as files for your web person.</span></li>
+      <li><span>A short written guide to making simple text changes yourself.</span></li>
+      <li><span>One round of changes in writing.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="supply">
+  <div class="wrap narrow">
+    <h2 class="display">What you supply</h2>
+    <ul class="checks">
+      <li><span>The address of your current site, and access to your domain settings (or someone who has it).</span></li>
+      <li><span><strong>DNS safety:</strong> we change only the website records; your email records are left alone. DNS changes happen only with your written OK, at a time we agree.</span></li>
+      <li><span>Any new photos, logos or text you want used. We use what is on your site now unless you send changes.</span></li>
+      <li><span>Written answers to a short form about your business and what each page is for.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="how">
+  <div class="wrap narrow">
+    <h2 class="display">How it works</h2>
+    <ol class="steps">
+      <li><strong>You email us</strong> your website address. We reply in writing with a plain yes or no on fit.</li>
+      <li><strong>A written quote</strong> listing the pages and what is included.</li>
+      <li><strong>A signed agreement</strong> before any work starts.</li>
+      <li><strong>We draft the new site</strong> and send a preview link. A person at AiLabs checks it before you see it.</li>
+      <li><strong>You check the preview</strong> and send one round of changes in writing.</li>
+      <li><strong>We publish it</strong> to the hosting account in your name, then remove our access.</li>
+    </ol>
+  </div>
+</section>
+<section id="fits">
+  <div class="wrap narrow">
+    <h2 class="display">What it suits</h2>
+    <ul class="checks">
+      <li><span>Small brochure-style sites: home, about, services, contact and similar pages.</span></li>
+      <li><span>Businesses happy to keep their current wording, or to send new wording themselves.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="never">
+  <div class="wrap narrow">
+    <h2 class="display">What it is not</h2>
+    <ul class="checks nots">
+      <li><span>An online shop, booking system, member login or anything with payments.</span></li>
+      <li><span>New copywriting, branding or logo design.</span></li>
+      <li><span>Search ranking work. We make no promise about search results or traffic.</span></li>
+      <li><span>Ongoing support. After handover, changes are a separate quote, or see <a href="/simple-hosting.html">Simple Hosting</a>.</span></li>
+      <li><span>A security review. See the <a href="/security-basics-check.html">Security Basics Check</a> for that.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="limits">
+  <div class="wrap narrow">
+    <h2 class="display">Honest limits</h2>
+    <ul class="checks">
+      <li><span>Sites with more than five pages, a blog with many posts, or special features need a separate written quote, or may not fit.</span></li>
+      <li><span>This is a new service. We have no published case studies or testimonials yet.</span></li>
+      <li><span>We take on one job at a time, so any start date is agreed in writing.</span></li>
+      <li><span>At this time we are not taking on IT-services and technology-services firms, or health practices as clients.</span></li>
+      <li><span>We may decline any request.</span></li>
+    </ul>
+  </div>
+</section>
+<section id="faq">
+  <div class="wrap narrow">
+    <h2 class="display">Questions</h2>
+    <details><summary>Who owns the website?</summary><p>You own the domain and the hosting account. The site is published in your name.</p></details>
+    <details><summary>Do you host it for us?</summary><p>Not as part of the NZ$890. We publish it to a hosting account in your name. If you need us to set that up too, Simple Hosting is NZ$190 extra (NZ$1,080 in total), plus any host plan fees.</p></details>
+    <details><summary>Is the price fixed?</summary><p>Yes. NZ$890 for up to five pages, quoted in writing before you commit.</p></details>
+    <details><summary>Do we need to meet or call?</summary><p>No. Everything is by email and shared documents.</p></details>
+    <details><summary>Do you have case studies?</summary><p>Not yet. This is a new service and we would rather say so than invent proof.</p></details>
+  </div>
+</section>
+<section id="contact">
+  <div class="wrap narrow">
+    <h2 class="display">Questions before you start?</h2>
+    <p class="alt-head">Email us your current website address and we will reply with a plain yes or no on whether it fits.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:hello@ailabs.co.nz?subject=Website%20Refresh">Email hello@ailabs.co.nz</a>
+    </div>
+    <p class="note">We use what you send to reply to you and, for a paid job, to do the work. See our <a href="/privacy.html">privacy policy</a>. Other services: <a href="/services">all services</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <a href="/" class="logo">AiLabs<span class="logo-dot" aria-hidden="true"></span></a>
+  <nav class="footer-legal" aria-label="Legal">
+    <a href="/services">All services</a>
+    <a href="/services#websites">Websites</a>
+    <a href="/services#security">Security &amp; readiness</a>
+    <a href="/services#automations">Automations</a>
+    <a href="/services#documents">Documents</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/data-deletion.html">Data deletion</a>
+  </nav>
+  <p>&copy; 2026 AiLabs &middot; Christchurch, New Zealand &middot; <a href="mailto:hello@ailabs.co.nz">hello@ailabs.co.nz</a></p>
+</footer>
+</body>
+</html>
